@@ -1,0 +1,50 @@
+{"id": "q01", "question": "How often does Harbor ship a new version?", "expected": "Every second Tuesday."}
+{"id": "q02", "question": "When is the code freeze?", "expected": "At 5 pm on the Thursday before a release."}
+{"id": "q03", "question": "Which defects may still be fixed after the code freeze?", "expected": "Only critical and high defects."}
+{"id": "q04", "question": "Who must approve a fix that is merged after the freeze?", "expected": "The release manager and one tester."}
+{"id": "q05", "question": "How many defect levels are there?", "expected": "Four."}
+{"id": "q06", "question": "What makes a defect critical?", "expected": "It blocks all users or loses data."}
+{"id": "q07", "question": "What makes a defect high?", "expected": "It breaks a main feature and has no workaround."}
+{"id": "q08", "question": "Who can sign a waiver for a high defect?", "expected": "The product owner."}
+{"id": "q09", "question": "Can a critical defect be waived?", "expected": "No. It must be fixed before release."}
+{"id": "q10", "question": "How long does a waiver last?", "expected": "One release only."}
+{"id": "q11", "question": "When must a medium defect be fixed?", "expected": "Within 30 days."}
+{"id": "q12", "question": "What is the deadline for fixing a low defect?", "expected": "There is no deadline."}
+{"id": "q13", "question": "What is the first response time for a critical defect?", "expected": "Within 1 hour, at any time of day."}
+{"id": "q14", "question": "What is the first response time for a high defect?", "expected": "Within 4 working hours."}
+{"id": "q15", "question": "What is the first response time for a medium defect?", "expected": "Within 2 working days."}
+{"id": "q16", "question": "A critical defect is reported at 3 am on a Sunday. When is the first response due?", "expected": "By 4 am on that Sunday, because the 1 hour limit applies at any time of day."}
+{"id": "q17", "question": "How many automated tests are in the regression suite?", "expected": "420."}
+{"id": "q18", "question": "When does the regression suite run?", "expected": "Every night at 2 am."}
+{"id": "q19", "question": "What pass rate does a release need?", "expected": "98 percent or more."}
+{"id": "q20", "question": "A nightly run passes 97 percent. Can Harbor release?", "expected": "No. A release needs 98 percent or more."}
+{"id": "q21", "question": "What must every failed test have before a release?", "expected": "A linked defect."}
+{"id": "q22", "question": "What is a flaky test?", "expected": "A test that fails and then passes on a rerun."}
+{"id": "q23", "question": "When does a flaky test move to quarantine?", "expected": "After 3 flaky results in 7 days."}
+{"id": "q24", "question": "Does a quarantined test count toward the pass rate?", "expected": "No."}
+{"id": "q25", "question": "How long does the owner have to deal with a quarantined test?", "expected": "10 working days to fix or delete it."}
+{"id": "q26", "question": "When do performance tests run?", "expected": "Every Friday."}
+{"id": "q27", "question": "Where do performance tests run?", "expected": "On the staging environment."}
+{"id": "q28", "question": "How fast must the checkout page load?", "expected": "In under 2 seconds for 95 percent of requests with 500 users at once."}
+{"id": "q29", "question": "How many users at once are simulated in the checkout page target?", "expected": "500."}
+{"id": "q30", "question": "Performance is 12 percent slower than the last release. What happens?", "expected": "The release is blocked, because the slowdown is more than 10 percent."}
+{"id": "q31", "question": "Performance is 8 percent slower than the last release. Does that block the release?", "expected": "No. Only a slowdown of more than 10 percent blocks it."}
+{"id": "q32", "question": "Which accessibility standard does Harbor follow?", "expected": "WCAG 2.2 level AA."}
+{"id": "q33", "question": "When do automated accessibility checks run?", "expected": "On every pull request."}
+{"id": "q34", "question": "How often is the manual screen reader check done?", "expected": "Once per quarter."}
+{"id": "q35", "question": "Which team does the manual screen reader check?", "expected": "The design team."}
+{"id": "q36", "question": "How often is staging refreshed from production?", "expected": "Every Sunday."}
+{"id": "q37", "question": "What is masked when staging is refreshed?", "expected": "Customer names and emails."}
+{"id": "q38", "question": "May testers copy production data to their own computers?", "expected": "No."}
+{"id": "q39", "question": "What do you need to reach staging?", "expected": "A VPN."}
+{"id": "q40", "question": "When does staging access expire?", "expected": "After 90 days without use."}
+{"id": "q41", "question": "When is a rollback started?", "expected": "When the error rate stays above 2 percent for 10 minutes after a release."}
+{"id": "q42", "question": "The error rate is 3 percent for 5 minutes after a release. Is a rollback started?", "expected": "No. It must stay above 2 percent for 10 minutes."}
+{"id": "q43", "question": "Does the on-call engineer need approval to start a rollback?", "expected": "No."}
+{"id": "q44", "question": "How quickly must a rollback finish?", "expected": "Within 15 minutes."}
+{"id": "q45", "question": "When is the review after a rollback held?", "expected": "Within 5 working days."}
+{"id": "q46", "question": "Does the rollback review name individuals?", "expected": "No."}
+{"id": "q47", "question": "How long is test evidence kept?", "expected": "18 months."}
+{"id": "q48", "question": "When are screenshots required?", "expected": "For failed manual tests only."}
+{"id": "q49", "question": "How long is an exploratory testing session?", "expected": "90 minutes."}
+{"id": "q50", "question": "Does an exploratory testing session need a script?", "expected": "No. It needs a written goal, but not a script."}
