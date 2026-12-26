@@ -1,0 +1,50 @@
+q01 :: (2nd|second|every other|every 2|two weeks|2 weeks|biweekly).*tuesday|tuesday.*(second|other|2 weeks) ::
+q02 :: 5 pm && thursday ::
+q03 :: critical && high :: \b(medium|low)\b(?!.*(not|cannot))
+q04 :: release manager && tester ::
+q05 :: \b4\b ::
+q06 :: block && all users|loses data|lose data|data loss ::
+q07 :: main feature && no workaround|without (a )?workaround|not have a workaround ::
+q08 :: product owner ::
+q09 :: NEG|must be fixed :: ^yes
+q10 :: \b1 release|single release|1 time ::
+q11 :: \b30 days ::
+q12 :: \bno\b.*deadline|not have a (specific )?deadline|no specific|without a deadline ::
+q13 :: \b1 hour ::
+q14 :: \b4 (working )?hours ::
+q15 :: \b2 (working |business )?days ::
+q16 :: \b4 am|\b1 hour ::
+q17 :: \b420\b ::
+q18 :: \b2 am && night|daily|every day ::
+q19 :: \b98\b ::
+q20 :: NEG|does not meet|below :: ^yes
+q21 :: defect ::
+q22 :: fail && pass && rerun|re-run|retry|run again ::
+q23 :: \b3\b && \b7 days ::
+q24 :: NEG :: ^yes
+q25 :: \b10 (working |business )?days ::
+q26 :: friday ::
+q27 :: staging ::
+q28 :: \b2 seconds ::
+q29 :: \b500\b ::
+q30 :: block|not be released|cannot be released|delay :: not block|n't block|^no\b
+q31 :: NEG :: ^yes
+q32 :: wcag && 2\.2|level aa|\baa\b ::
+q33 :: pull request ::
+q34 :: quarter|3 months ::
+q35 :: design ::
+q36 :: sunday|week ::
+q37 :: name && email ::
+q38 :: NEG :: ^yes
+q39 :: vpn ::
+q40 :: \b90 days ::
+q41 :: \b2% && \b10 min ::
+q42 :: NEG :: ^yes
+q43 :: NEG|without approval :: ^yes
+q44 :: \b15 min ::
+q45 :: \b5 (working |business )?days ::
+q46 :: NEG :: ^yes
+q47 :: \b18 months ::
+q48 :: fail && manual ::
+q49 :: \b90 min ::
+q50 :: NEG :: ^yes

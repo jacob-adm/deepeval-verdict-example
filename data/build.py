@@ -1,5 +1,7 @@
-"""Write questions.jsonl: 50 questions about policy.md, each with the right answer."""
+"""Write questions.jsonl (for trying prompts) and heldback.jsonl: 50 questions each about policy.md,
+with the right answer and the fact check. Every right answer must pass its own check."""
 import json, pathlib
+from facts import fact_check, parse
 Q = """How often does Harbor ship a new version?|Every second Tuesday.
 When is the code freeze?|At 5 pm on the Thursday before a release.
 Which defects may still be fixed after the code freeze?|Only critical and high defects.
@@ -50,8 +52,19 @@ How long is test evidence kept?|18 months.
 When are screenshots required?|For failed manual tests only.
 How long is an exploratory testing session?|90 minutes.
 Does an exploratory testing session need a script?|No. It needs a written goal, but not a script."""
+HERE = pathlib.Path(__file__).parent
 rows = [dict(zip(("question", "expected"), l.split("|"))) for l in Q.splitlines()]
-assert len(rows) == 50 and len({r["question"] for r in rows}) == 50
-with open(pathlib.Path(__file__).with_name("questions.jsonl"), "w") as f:
-    for i, r in enumerate(rows, 1):
-        f.write(json.dumps({"id": f"q{i:02d}", **r}) + "\n")
+checks = [[c.strip() for c in l.split("::")] for l in (HERE / "checks_dev.txt").read_text().splitlines()]
+for i, (r, (key, must, must_not)) in enumerate(zip(rows, checks, strict=True), 1):
+    assert key == f"q{i:02d}"
+    r.update(must=parse(must), must_not=parse(must_not))
+held = []
+for l in (HERE / "heldback.txt").read_text().splitlines():
+    question, expected, must, must_not = [c.strip() for c in l.split("::")]
+    held.append({"question": question, "expected": expected, "must": parse(must), "must_not": parse(must_not)})
+assert len(rows) == len(held) == 50 and len({r["question"] for r in rows + held}) == 100
+for name, part, letter in (("questions.jsonl", rows, "q"), ("heldback.jsonl", held, "h")):
+    with open(HERE / name, "w") as f:
+        for i, r in enumerate(part, 1):
+            assert fact_check(r["expected"], r["must"], r["must_not"]), r
+            f.write(json.dumps({"id": f"{letter}{i:02d}", **r}) + "\n")

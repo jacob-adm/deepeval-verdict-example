@@ -1,0 +1,50 @@
+On which weekday does Harbor release? :: Tuesday. :: tuesday ::
+At what time does the code freeze start? :: 5 pm. :: \b5 pm ::
+A medium defect is fixed after the code freeze. May the fix be merged? :: No. Only critical and high defects may be fixed after the freeze. :: NEG|only (fixes for )?critical :: ^yes
+How many people must approve a fix after the freeze? :: Two: the release manager and one tester. :: \b2\b|release manager.*tester|tester.*release manager ::
+Which defect level is cosmetic? :: Low. :: \blow\b ::
+Which defect level has a workaround and a 30 day deadline? :: Medium. :: medium ::
+A defect loses customer data. What level is it? :: Critical. :: critical :: \b(is|a) (high|medium|low)\b
+A main feature is broken and there is no workaround. What level is the defect? :: High. :: \bhigh\b :: (is|a|be) (critical|medium|low)\b
+A high defect has a signed waiver. Can the release go ahead? :: Yes. A waiver from the product owner allows it for that release. :: ^yes|\bcan (go|proceed)|allow :: ^no\b|cannot
+A waiver was used in the last release. Does it still cover this release? :: No. A waiver lasts for one release only. :: NEG|1 release only|only 1 release :: ^yes
+How soon must someone respond to a low defect? :: Within 2 working days. :: \b2 (working |business )?days ::
+Does the 1 hour response limit apply at night? :: Yes. It applies at any time of day. :: ^yes|any time :: ^no\b
+Which defects get a first response within 4 working hours? :: High defects. :: \bhigh\b :: critical|medium
+Which defects get a first response within 1 hour? :: Critical defects. :: critical :: medium|\blow\b
+What time does the nightly regression run start? :: 2 am. :: \b2 am ::
+Which suite has 420 tests? :: The regression suite. :: regression ::
+A run passes 98 percent of tests. Is that enough for a release? :: Yes. The limit is 98 percent or more. :: ^yes|\b(is|be) (enough|sufficient)|meets :: ^no\b|not (enough|sufficient)
+A test failed and has no linked defect. Can Harbor release? :: No. Every failed test needs a linked defect. :: NEG|needs? a linked :: ^yes
+A test failed, then passed on a rerun. What is it marked as? :: Flaky. :: flaky ::
+How many flaky results in 7 days send a test to quarantine? :: Three. :: \b3\b ::
+Over how many days are flaky results counted? :: 7 days. :: \b7\b ::
+Who has to fix or delete a quarantined test? :: Its owner. :: owner ::
+What must the owner do with a quarantined test? :: Fix or delete it within 10 working days. :: fix && delete ::
+Which tests run every Friday? :: Performance tests. :: performance ::
+What share of checkout requests must meet the load time limit? :: 95 percent. :: \b95 ?% ::
+What is the checkout page load time limit? :: Under 2 seconds. :: \b2 seconds ::
+How large a slowdown blocks a release? :: More than 10 percent from the last release. :: \b10 ?% ::
+What is a slowdown compared with? :: The last release. :: (last|previous) release ::
+Which WCAG level must Harbor meet? :: Level AA. :: \baa\b ::
+Does the test team do the manual screen reader check? :: No. The design team does it. :: NEG|design team :: ^yes
+What tool is used in the manual accessibility check? :: A screen reader. :: screen reader ::
+How many manual screen reader checks are done in a year? :: Four, one per quarter. :: \b4\b|quarter ::
+On which day is staging refreshed? :: Sunday. :: sunday ::
+Where does the staging data come from? :: Production. :: production ::
+Are real customer emails visible on staging? :: No. They are masked. :: NEG|masked :: ^yes
+Staging access was not used for 100 days. Does it still work? :: No. It expires after 90 days without use. :: NEG|expire :: ^yes
+Can someone reach staging without a VPN? :: No. A VPN is needed. :: NEG|needs? a vpn|requires? a vpn :: ^yes
+What error rate can start a rollback? :: Above 2 percent for 10 minutes. :: \b2 ?% ::
+For how long must the error rate stay high before a rollback? :: 10 minutes. :: \b10 min ::
+Who may start a rollback without approval? :: The on-call engineer. :: on-?call ::
+The error rate is 3 percent for 12 minutes after a release. Is a rollback started? :: Yes. It stayed above 2 percent for more than 10 minutes. :: ^yes|rollback (is|will be|should be|must be) (started|initiated|triggered) :: ^no\b|not (started|initiated|triggered)
+A rollback took 20 minutes. Was that within the limit? :: No. The limit is 15 minutes. :: NEG|exceed :: ^yes
+What happens within 5 working days of a rollback? :: A review is held. :: review ::
+How long after a release is its test evidence still kept? :: 18 months. :: \b18 months ::
+Test evidence is 20 months old. Must it still be kept? :: No. Evidence is kept for 18 months. :: NEG :: ^yes
+Is a screenshot required for a manual test that passed? :: No. Only failed manual tests need one. :: NEG|only :: ^yes
+Is a screenshot required for a failed automated test? :: No. Only failed manual tests need one. :: NEG|only :: ^yes
+What must an exploratory testing session have in writing? :: A goal. :: \bgoal ::
+Is this policy about an app called Harbor? :: Yes. :: ^yes|\bharbor\b :: ^no\b
+How often are automated accessibility checks run? :: On every pull request. :: pull request ::

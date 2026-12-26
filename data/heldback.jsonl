@@ -1,0 +1,50 @@
+{"id": "h01", "question": "On which weekday does Harbor release?", "expected": "Tuesday.", "must": ["tuesday"], "must_not": []}
+{"id": "h02", "question": "At what time does the code freeze start?", "expected": "5 pm.", "must": ["\\b5 pm"], "must_not": []}
+{"id": "h03", "question": "A medium defect is fixed after the code freeze. May the fix be merged?", "expected": "No. Only critical and high defects may be fixed after the freeze.", "must": ["\\bno\\b|\\bnot\\b|n't\\b|\\bcannot\\b|only (fixes for )?critical"], "must_not": ["^yes"]}
+{"id": "h04", "question": "How many people must approve a fix after the freeze?", "expected": "Two: the release manager and one tester.", "must": ["\\b2\\b|release manager.*tester|tester.*release manager"], "must_not": []}
+{"id": "h05", "question": "Which defect level is cosmetic?", "expected": "Low.", "must": ["\\blow\\b"], "must_not": []}
+{"id": "h06", "question": "Which defect level has a workaround and a 30 day deadline?", "expected": "Medium.", "must": ["medium"], "must_not": []}
+{"id": "h07", "question": "A defect loses customer data. What level is it?", "expected": "Critical.", "must": ["critical"], "must_not": ["\\b(is|a) (high|medium|low)\\b"]}
+{"id": "h08", "question": "A main feature is broken and there is no workaround. What level is the defect?", "expected": "High.", "must": ["\\bhigh\\b"], "must_not": ["(is|a|be) (critical|medium|low)\\b"]}
+{"id": "h09", "question": "A high defect has a signed waiver. Can the release go ahead?", "expected": "Yes. A waiver from the product owner allows it for that release.", "must": ["^yes|\\bcan (go|proceed)|allow"], "must_not": ["^no\\b|cannot"]}
+{"id": "h10", "question": "A waiver was used in the last release. Does it still cover this release?", "expected": "No. A waiver lasts for one release only.", "must": ["\\bno\\b|\\bnot\\b|n't\\b|\\bcannot\\b|1 release only|only 1 release"], "must_not": ["^yes"]}
+{"id": "h11", "question": "How soon must someone respond to a low defect?", "expected": "Within 2 working days.", "must": ["\\b2 (working |business )?days"], "must_not": []}
+{"id": "h12", "question": "Does the 1 hour response limit apply at night?", "expected": "Yes. It applies at any time of day.", "must": ["^yes|any time"], "must_not": ["^no\\b"]}
+{"id": "h13", "question": "Which defects get a first response within 4 working hours?", "expected": "High defects.", "must": ["\\bhigh\\b"], "must_not": ["critical|medium"]}
+{"id": "h14", "question": "Which defects get a first response within 1 hour?", "expected": "Critical defects.", "must": ["critical"], "must_not": ["medium|\\blow\\b"]}
+{"id": "h15", "question": "What time does the nightly regression run start?", "expected": "2 am.", "must": ["\\b2 am"], "must_not": []}
+{"id": "h16", "question": "Which suite has 420 tests?", "expected": "The regression suite.", "must": ["regression"], "must_not": []}
+{"id": "h17", "question": "A run passes 98 percent of tests. Is that enough for a release?", "expected": "Yes. The limit is 98 percent or more.", "must": ["^yes|\\b(is|be) (enough|sufficient)|meets"], "must_not": ["^no\\b|not (enough|sufficient)"]}
+{"id": "h18", "question": "A test failed and has no linked defect. Can Harbor release?", "expected": "No. Every failed test needs a linked defect.", "must": ["\\bno\\b|\\bnot\\b|n't\\b|\\bcannot\\b|needs? a linked"], "must_not": ["^yes"]}
+{"id": "h19", "question": "A test failed, then passed on a rerun. What is it marked as?", "expected": "Flaky.", "must": ["flaky"], "must_not": []}
+{"id": "h20", "question": "How many flaky results in 7 days send a test to quarantine?", "expected": "Three.", "must": ["\\b3\\b"], "must_not": []}
+{"id": "h21", "question": "Over how many days are flaky results counted?", "expected": "7 days.", "must": ["\\b7\\b"], "must_not": []}
+{"id": "h22", "question": "Who has to fix or delete a quarantined test?", "expected": "Its owner.", "must": ["owner"], "must_not": []}
+{"id": "h23", "question": "What must the owner do with a quarantined test?", "expected": "Fix or delete it within 10 working days.", "must": ["fix", "delete"], "must_not": []}
+{"id": "h24", "question": "Which tests run every Friday?", "expected": "Performance tests.", "must": ["performance"], "must_not": []}
+{"id": "h25", "question": "What share of checkout requests must meet the load time limit?", "expected": "95 percent.", "must": ["\\b95 ?%"], "must_not": []}
+{"id": "h26", "question": "What is the checkout page load time limit?", "expected": "Under 2 seconds.", "must": ["\\b2 seconds"], "must_not": []}
+{"id": "h27", "question": "How large a slowdown blocks a release?", "expected": "More than 10 percent from the last release.", "must": ["\\b10 ?%"], "must_not": []}
+{"id": "h28", "question": "What is a slowdown compared with?", "expected": "The last release.", "must": ["(last|previous) release"], "must_not": []}
+{"id": "h29", "question": "Which WCAG level must Harbor meet?", "expected": "Level AA.", "must": ["\\baa\\b"], "must_not": []}
+{"id": "h30", "question": "Does the test team do the manual screen reader check?", "expected": "No. The design team does it.", "must": ["\\bno\\b|\\bnot\\b|n't\\b|\\bcannot\\b|design team"], "must_not": ["^yes"]}
+{"id": "h31", "question": "What tool is used in the manual accessibility check?", "expected": "A screen reader.", "must": ["screen reader"], "must_not": []}
+{"id": "h32", "question": "How many manual screen reader checks are done in a year?", "expected": "Four, one per quarter.", "must": ["\\b4\\b|quarter"], "must_not": []}
+{"id": "h33", "question": "On which day is staging refreshed?", "expected": "Sunday.", "must": ["sunday"], "must_not": []}
+{"id": "h34", "question": "Where does the staging data come from?", "expected": "Production.", "must": ["production"], "must_not": []}
+{"id": "h35", "question": "Are real customer emails visible on staging?", "expected": "No. They are masked.", "must": ["\\bno\\b|\\bnot\\b|n't\\b|\\bcannot\\b|masked"], "must_not": ["^yes"]}
+{"id": "h36", "question": "Staging access was not used for 100 days. Does it still work?", "expected": "No. It expires after 90 days without use.", "must": ["\\bno\\b|\\bnot\\b|n't\\b|\\bcannot\\b|expire"], "must_not": ["^yes"]}
+{"id": "h37", "question": "Can someone reach staging without a VPN?", "expected": "No. A VPN is needed.", "must": ["\\bno\\b|\\bnot\\b|n't\\b|\\bcannot\\b|needs? a vpn|requires? a vpn"], "must_not": ["^yes"]}
+{"id": "h38", "question": "What error rate can start a rollback?", "expected": "Above 2 percent for 10 minutes.", "must": ["\\b2 ?%"], "must_not": []}
+{"id": "h39", "question": "For how long must the error rate stay high before a rollback?", "expected": "10 minutes.", "must": ["\\b10 min"], "must_not": []}
+{"id": "h40", "question": "Who may start a rollback without approval?", "expected": "The on-call engineer.", "must": ["on-?call"], "must_not": []}
+{"id": "h41", "question": "The error rate is 3 percent for 12 minutes after a release. Is a rollback started?", "expected": "Yes. It stayed above 2 percent for more than 10 minutes.", "must": ["^yes|rollback (is|will be|should be|must be) (started|initiated|triggered)"], "must_not": ["^no\\b|not (started|initiated|triggered)"]}
+{"id": "h42", "question": "A rollback took 20 minutes. Was that within the limit?", "expected": "No. The limit is 15 minutes.", "must": ["\\bno\\b|\\bnot\\b|n't\\b|\\bcannot\\b|exceed"], "must_not": ["^yes"]}
+{"id": "h43", "question": "What happens within 5 working days of a rollback?", "expected": "A review is held.", "must": ["review"], "must_not": []}
+{"id": "h44", "question": "How long after a release is its test evidence still kept?", "expected": "18 months.", "must": ["\\b18 months"], "must_not": []}
+{"id": "h45", "question": "Test evidence is 20 months old. Must it still be kept?", "expected": "No. Evidence is kept for 18 months.", "must": ["\\bno\\b|\\bnot\\b|n't\\b|\\bcannot\\b"], "must_not": ["^yes"]}
+{"id": "h46", "question": "Is a screenshot required for a manual test that passed?", "expected": "No. Only failed manual tests need one.", "must": ["\\bno\\b|\\bnot\\b|n't\\b|\\bcannot\\b|only"], "must_not": ["^yes"]}
+{"id": "h47", "question": "Is a screenshot required for a failed automated test?", "expected": "No. Only failed manual tests need one.", "must": ["\\bno\\b|\\bnot\\b|n't\\b|\\bcannot\\b|only"], "must_not": ["^yes"]}
+{"id": "h48", "question": "What must an exploratory testing session have in writing?", "expected": "A goal.", "must": ["\\bgoal"], "must_not": []}
+{"id": "h49", "question": "Is this policy about an app called Harbor?", "expected": "Yes.", "must": ["^yes|\\bharbor\\b"], "must_not": ["^no\\b"]}
+{"id": "h50", "question": "How often are automated accessibility checks run?", "expected": "On every pull request.", "must": ["pull request"], "must_not": []}
