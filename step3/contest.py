@@ -1,6 +1,6 @@
 """usage: contest.py RESULT.jsonl...   Prints one table of false wins and one of gains found, in percent."""
 import json, math, sys
-ORDER = ["deepeval_average", "mlflow_one", "kiln_one", "mlflow_average", "kiln_average", "mlflow_strict", "kiln_strict", "verdict_average", "verdict_repeats"]
+ORDER = ["deepeval_average", "mlflow_one", "kiln_one", "mlflow_average", "kiln_average", "mlflow_strict", "kiln_strict", "verdict_average", "verdict_repeats", "verdict_changes"]
 
 def table(rows, field, keep):
     rows = [r for r in rows if keep(r)]; cases = []
@@ -30,7 +30,7 @@ def contests(rows, ours="verdict_average"):
     by = {(r["tool"], r["versions"], r["gain"], r["drift"]): r for r in rows}
     print("| Changes | Gain | Rival | Holds false wins | Rival found | " + ours + " found | Result |\n|--:|--:|:--|:--|--:|--:|:--|")
     for (tool, v, g, d), r in by.items():
-        if not g or tool.startswith("verdict"): continue
+        if not g or tool == ours: continue
         ok = holds(by[tool, v, 0.0, 0.0]); mine = by[ours, v, g, d]
         print(f"| {v} | +{g:.0%} | {tool} | {'yes' if ok else 'no'} | {r['found'] / r['times']:.1%} | {mine['found'] / mine['times']:.1%} | {contest(mine, r) if ok else 'rival out'} |")
 
@@ -43,4 +43,4 @@ if __name__ == "__main__":
         print("\nHolds false wins at 5%\n")
         for x in rows:
             if not x["gain"]: print(f"- {x['tool']}, {x['versions']} changes{', drift' if x['drift'] else ''}: {'yes' if holds(x) else 'no'} ({x['false_win']} of {x['times']})")
-        print("\nContest\n"); contests(rows)
+        print("\nContest\n"); contests(rows, "verdict_changes" if any(r["tool"] == "verdict_changes" for r in rows) else "verdict_average")

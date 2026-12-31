@@ -64,5 +64,11 @@ def verdict_repeats(versions):
         if decide(runs, alpha=ALPHA / (len(versions) - 1))["settings"]["winner"] == "version=change": out.append(i)
     return out
 
-BY_ENVIRONMENT = {"mlflow": [mlflow_one, mlflow_average, mlflow_strict], "kiln": [kiln_one, kiln_average, kiln_strict],
+def verdict_changes(versions):
+    """tune-verdict changes: every change against the original, over the repeats of each."""
+    from tune_verdict.changes import judge
+    data = [{"name": f"{i:03}", "metric": None, "runs": [dict(enumerate(r)) for r in v]} for i, v in enumerate(versions)]
+    return sorted(int(name) for name in judge(data, ALPHA)["better"])
+
+BY_ENVIRONMENT = {"changes": [verdict_changes], "repeats": [verdict_repeats], "mlflow": [mlflow_one, mlflow_average, mlflow_strict], "kiln": [kiln_one, kiln_average, kiln_strict],
                   "verdict": [deepeval_average, verdict_average, verdict_repeats]}
