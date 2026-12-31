@@ -14,3 +14,11 @@ released. It was tuned on seeds from 2,000,000 up; nothing below has been run.
 - **Real scores:** step 2's fact check and G-Eval through the command itself. **Not a fresh test:**
   step 3 already showed that the unchanged prompt's G-Eval scores fool three tools' averages.
 - **Ease:** step 3's count again, from files DeepEval saves itself.
+
+## Second run, planned after the first
+
+A review found that the command pooled the degrees of freedom of the two versions, which made false
+claims too common when their repeats differ. The fix also makes it slightly stricter with equal
+repeats, so the first run no longer describes the code. The same plan is run again with tune-verdict
+at `5e0b5f7` on new seeds, 20,001 to 21,000, for every setup. Its files are in `step4/final/`, and it
+replaces the first run's numbers whichever way it falls.
