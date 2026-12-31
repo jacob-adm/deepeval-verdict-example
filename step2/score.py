@@ -11,8 +11,9 @@ from facts import fact_check
 
 def main():
     a = argparse.ArgumentParser(); a.add_argument("answers"); a.add_argument("out"); a.add_argument("--questions", required=True)
-    a.add_argument("--no-judge", action="store_true"); a.add_argument("--judge", default="qwen3:8b"); a = a.parse_args()
+    a.add_argument("--prompts"); a.add_argument("--no-judge", action="store_true"); a.add_argument("--judge", default="qwen3:8b"); a = a.parse_args()
     qs = {q["id"]: q for q in map(json.loads, open(a.questions))}; rows = [json.loads(l) for l in open(a.answers)]
+    if a.prompts: rows = [r for r in rows if r["prompt"] in a.prompts.split(",")]
     out = pathlib.Path(a.out)
     have = {(r["id"], r["answer"]) for r in map(json.loads, open(out))} if out.exists() else set()
     todo = [k for k in dict.fromkeys((r["id"], r["answer"]) for r in rows) if k not in have]

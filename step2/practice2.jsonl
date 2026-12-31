@@ -1,0 +1,450 @@
+{"prompt": "question-twice", "repeat": 1, "id": "q01", "seed": 5001001, "answer": "Harbor does not explicitly state how often it ships a new version, but the release and test policy outlines that code freeze is at 5 pm on the Thursday before a release, and defects have a deadline to be merged, with fixes requiring approval from the release manager and testers."}
+{"prompt": "question-twice", "repeat": 1, "id": "q02", "seed": 5001002, "answer": "The code freeze is at 5 pm on the Thursday before a release."}
+{"prompt": "question-twice", "repeat": 1, "id": "q03", "seed": 5001003, "answer": "Based on the policy, critical defects, high defects, and medium and low defects may still be fixed after the code freeze, but only with approval from the release manager and one tester."}
+{"prompt": "question-twice", "repeat": 1, "id": "q04", "seed": 5001004, "answer": "According to the Harbor release and test policy, fixes that are merged after the freeze must be approved by the release manager and one tester."}
+{"prompt": "question-twice", "repeat": 1, "id": "q05", "seed": 5001005, "answer": "There are 4 defect levels: critical, high, medium, and low."}
+{"prompt": "question-twice", "repeat": 1, "id": "q06", "seed": 5001006, "answer": "A critical defect is a defect that blocks all users or loses data, and must be fixed before release."}
+{"prompt": "question-twice", "repeat": 1, "id": "q07", "seed": 5001007, "answer": "Based on the Harbor release and test policy, a defect is considered high if it is a critical defect, breaks a main feature with no workaround, or requires a waiver from the release manager and one tester."}
+{"prompt": "question-twice", "repeat": 1, "id": "q08", "seed": 5001008, "answer": "A waiver can be signed by the release manager and one tester for a high defect."}
+{"prompt": "question-twice", "repeat": 1, "id": "q09", "seed": 5001009, "answer": "No, a critical defect cannot be waived. The policy states that critical defects must be fixed before release and that they block all users or lose data, and that they must be approved from the release manager and at least one tester."}
+{"prompt": "question-twice", "repeat": 1, "id": "q10", "seed": 5001010, "answer": "A waiver lasts for one release only."}
+{"prompt": "question-twice", "repeat": 1, "id": "q11", "seed": 5001011, "answer": "A medium defect with a workaround must be fixed within 30 days."}
+{"prompt": "question-twice", "repeat": 1, "id": "q12", "seed": 5001012, "answer": "There is no specific deadline mentioned for fixing a low defect in the policy. In fact, low defects are described as having \"no deadline\", and are only intended to be cosmetic and have no impact on the release."}
+{"prompt": "question-twice", "repeat": 1, "id": "q13", "seed": 5001013, "answer": "The first response time for a critical defect is 1 hour, at any time of day."}
+{"prompt": "question-twice", "repeat": 1, "id": "q14", "seed": 5001014, "answer": "According to the policy, high defects have a first response time within 4 working hours."}
+{"prompt": "question-twice", "repeat": 1, "id": "q15", "seed": 5001015, "answer": "According to the policy, a medium defect has a first response time within 2 working days."}
+{"prompt": "question-twice", "repeat": 1, "id": "q16", "seed": 5001016, "answer": "The first response due to the critical defect is within 1 hour, at any time of day."}
+{"prompt": "question-twice", "repeat": 1, "id": "q17", "seed": 5001017, "answer": "The regression suite has 420 automated tests."}
+{"prompt": "question-twice", "repeat": 1, "id": "q18", "seed": 5001018, "answer": "The regression suite runs every night at 2 am."}
+{"prompt": "question-twice", "repeat": 1, "id": "q19", "seed": 5001019, "answer": "A release needs a pass rate of 98 percent or more, with every failed test needing a linked defect, and tests that fail and then pass on a rerun are marked flaky and move to quarantine after 3 flaky results in 7 days."}
+{"prompt": "question-twice", "repeat": 1, "id": "q20", "seed": 5001020, "answer": "The nightly run passes 97 percent, which meets the Harbor ship release policy's 98 percent pass rate requirement."}
+{"prompt": "question-twice", "repeat": 1, "id": "q21", "seed": 5001021, "answer": "Before a release, every failed test must have a linked defect."}
+{"prompt": "question-twice", "repeat": 1, "id": "q22", "seed": 5001022, "answer": "A flaky test is a test that fails to pass or fails after multiple attempts, and its status is marked as \"flaky\" after 3 consecutive failed results, which can be up to 7 days."}
+{"prompt": "question-twice", "repeat": 1, "id": "q23", "seed": 5001023, "answer": "A flaky test moves to quarantine after 3 flaky results in 7 days."}
+{"prompt": "question-twice", "repeat": 1, "id": "q24", "seed": 5001024, "answer": "No, a quarantined test does not count toward the pass rate. According to the policy, a quarantined test is not allowed to be re-run and does not contribute to the pass rate."}
+{"prompt": "question-twice", "repeat": 1, "id": "q25", "seed": 5001025, "answer": "The owner of a quarantined test has 10 working days to fix or delete it."}
+{"prompt": "question-twice", "repeat": 1, "id": "q26", "seed": 5001026, "answer": "Performance tests run every Friday on the staging environment."}
+{"prompt": "question-twice", "repeat": 1, "id": "q27", "seed": 5001027, "answer": "Performance tests run on the staging environment every Friday."}
+{"prompt": "question-twice", "repeat": 1, "id": "q28", "seed": 5001028, "answer": "The checkout page must load in under 2 seconds for 95 percent of requests with 500 users at once."}
+{"prompt": "question-twice", "repeat": 1, "id": "q29", "seed": 5001029, "answer": "The checkout page target does not specify the number of users per second."}
+{"prompt": "question-twice", "repeat": 1, "id": "q30", "seed": 5001030, "answer": "According to the Harbor release and test policy, since Performance tests run every Friday on the staging environment and block the release if the slowdown is more than 10 percent from the last release, and since the slowdown is 12 percent, the release cannot proceed."}
+{"prompt": "question-twice", "repeat": 1, "id": "q31", "seed": 5001031, "answer": "No, performance is not a blocker of the release. According to the Harbor release and test policy, the release can proceed with performance tests running every Friday on the staging environment, and the slowdown of 8 percent from the last release is not considered a critical issue."}
+{"prompt": "question-twice", "repeat": 1, "id": "q32", "seed": 5001032, "answer": "Harbor follows the Web Content Accessibility Guidelines (WCAG) 2.2 level AA standard."}
+{"prompt": "question-twice", "repeat": 1, "id": "q33", "seed": 5001033, "answer": "Automated accessibility checks run on every pull request."}
+{"prompt": "question-twice", "repeat": 1, "id": "q34", "seed": 5001034, "answer": "The manual screen reader check is done once per quarter by the design team."}
+{"prompt": "question-twice", "repeat": 1, "id": "q35", "seed": 5001035, "answer": "The manual screen reader checks the Design team."}
+{"prompt": "question-twice", "repeat": 1, "id": "q36", "seed": 5001036, "answer": "Staging is refreshed from production every Sunday."}
+{"prompt": "question-twice", "repeat": 1, "id": "q37", "seed": 5001037, "answer": "When staging is refreshed, customer names and emails are masked."}
+{"prompt": "question-twice", "repeat": 1, "id": "q38", "seed": 5001038, "answer": "No, testers are not allowed to copy production data to their own computers."}
+{"prompt": "question-twice", "repeat": 1, "id": "q39", "seed": 5001039, "answer": "You need to meet the requirements of a harbor ship release and test policy, which includes passing automated tests, having a 98% pass rate, and getting approval from release managers and testers for critical, high, medium, and low defects."}
+{"prompt": "question-twice", "repeat": 1, "id": "q40", "seed": 5001040, "answer": "Staging access expires after 90 days without use."}
+{"prompt": "question-twice", "repeat": 1, "id": "q41", "seed": 5001041, "answer": "A rollback is started when the error rate stays above 2 percent for 10 minutes after a release."}
+{"prompt": "question-twice", "repeat": 1, "id": "q42", "seed": 5001042, "answer": "Yes, a rollback is started when the error rate stays above 2 percent for 10 minutes after a release."}
+{"prompt": "question-twice", "repeat": 1, "id": "q43", "seed": 5001043, "answer": "Yes, the on-call engineer does need approval to start a rollback, as it requires finishing the rollback within 15 minutes and a review within 5 working days, which implies a level of approval and oversight."}
+{"prompt": "question-twice", "repeat": 1, "id": "q44", "seed": 5001044, "answer": "A rollback is started when the error rate stays above 2 percent for 10 minutes after a release, and it must finish within 15 minutes."}
+{"prompt": "question-twice", "repeat": 1, "id": "q45", "seed": 5001045, "answer": "The review after a rollback is held within 5 working days of any rollback."}
+{"prompt": "question-twice", "repeat": 1, "id": "q46", "seed": 5001046, "answer": "No, the rollback review does not name individuals. According to the provided policy, a rollback is started when the error rate stays above 2 percent for 10 minutes after a release, and the on-call engineer may start a rollback without approval."}
+{"prompt": "question-twice", "repeat": 1, "id": "q47", "seed": 5001047, "answer": "Test evidence is kept for 18 months."}
+{"prompt": "question-twice", "repeat": 1, "id": "q48", "seed": 5001048, "answer": "Screenshots are required only for failed manual tests, specifically for exploratory testing sessions lasting 90 minutes, and for failed tests that then pass after rerunning."}
+{"prompt": "question-twice", "repeat": 1, "id": "q49", "seed": 5001049, "answer": "Exploratory testing sessions are 90 minutes long."}
+{"prompt": "question-twice", "repeat": 1, "id": "q50", "seed": 5001050, "answer": "No, an exploratory testing session does not need a script, as the goal of exploratory testing is to discover and document defects, and the written goal is sufficient to guide the testing process."}
+{"prompt": "all-facts", "repeat": 1, "id": "q01", "seed": 5101001, "answer": "No."}
+{"prompt": "all-facts", "repeat": 1, "id": "q02", "seed": 5101002, "answer": "The code freeze is at 5 pm on the Thursday before a release."}
+{"prompt": "all-facts", "repeat": 1, "id": "q03", "seed": 5101003, "answer": "No. The policy states that fixes for critical and high defects must be approved by the release manager and a tester, and that waiver requests are only granted for one release."}
+{"prompt": "all-facts", "repeat": 1, "id": "q04", "seed": 5101004, "answer": "No."}
+{"prompt": "all-facts", "repeat": 1, "id": "q05", "seed": 5101005, "answer": "There are 4 defect levels: critical, high, medium, and low."}
+{"prompt": "all-facts", "repeat": 1, "id": "q06", "seed": 5101006, "answer": "No"}
+{"prompt": "all-facts", "repeat": 1, "id": "q07", "seed": 5101007, "answer": "No."}
+{"prompt": "all-facts", "repeat": 1, "id": "q08", "seed": 5101008, "answer": "No."}
+{"prompt": "all-facts", "repeat": 1, "id": "q09", "seed": 5101009, "answer": "No."}
+{"prompt": "all-facts", "repeat": 1, "id": "q10", "seed": 5101010, "answer": "No, this policy does not mention the duration of a waiver."}
+{"prompt": "all-facts", "repeat": 1, "id": "q11", "seed": 5101011, "answer": "This policy does not mention the deadline for fixing a medium defect."}
+{"prompt": "all-facts", "repeat": 1, "id": "q12", "seed": 5101012, "answer": "No."}
+{"prompt": "all-facts", "repeat": 1, "id": "q13", "seed": 5101013, "answer": "No, the policy does not mention the first response time for a critical defect."}
+{"prompt": "all-facts", "repeat": 1, "id": "q14", "seed": 5101014, "answer": "No, this policy does not mention the first response time for a high defect."}
+{"prompt": "all-facts", "repeat": 1, "id": "q15", "seed": 5101015, "answer": "No"}
+{"prompt": "all-facts", "repeat": 1, "id": "q16", "seed": 5101016, "answer": "No."}
+{"prompt": "all-facts", "repeat": 1, "id": "q17", "seed": 5101017, "answer": "No"}
+{"prompt": "all-facts", "repeat": 1, "id": "q18", "seed": 5101018, "answer": "The regression suite runs every night at 2 am."}
+{"prompt": "all-facts", "repeat": 1, "id": "q19", "seed": 5101019, "answer": "No, according to the policy, a release needs a pass rate of 98 percent or more."}
+{"prompt": "all-facts", "repeat": 1, "id": "q20", "seed": 5101020, "answer": "No, according to the policy, a nightly run that passes 97 percent does not qualify as a release."}
+{"prompt": "all-facts", "repeat": 1, "id": "q21", "seed": 5101021, "answer": "No."}
+{"prompt": "all-facts", "repeat": 1, "id": "q22", "seed": 5101022, "answer": "No."}
+{"prompt": "all-facts", "repeat": 1, "id": "q23", "seed": 5101023, "answer": "No."}
+{"prompt": "all-facts", "repeat": 1, "id": "q24", "seed": 5101024, "answer": "No. A flaky test moves to quarantine after 3 flaky results in 7 days."}
+{"prompt": "all-facts", "repeat": 1, "id": "q25", "seed": 5101025, "answer": "No, according to the policy, the owner has 10 working days to fix or delete a quarantined test."}
+{"prompt": "all-facts", "repeat": 1, "id": "q26", "seed": 5101026, "answer": "The policy does not mention a specific time or day for when performance tests run."}
+{"prompt": "all-facts", "repeat": 1, "id": "q27", "seed": 5101027, "answer": "Performance tests run every Friday on the staging environment."}
+{"prompt": "all-facts", "repeat": 1, "id": "q28", "seed": 5101028, "answer": "No."}
+{"prompt": "all-facts", "repeat": 1, "id": "q29", "seed": 5101029, "answer": "No."}
+{"prompt": "all-facts", "repeat": 1, "id": "q30", "seed": 5101030, "answer": "No, there is no policy or information provided to suggest what happens when Performance is 12 percent slower than the last release."}
+{"prompt": "all-facts", "repeat": 1, "id": "q31", "seed": 5101031, "answer": "No, according to the policy, the performance tests run every Friday on the staging environment, which means the previous release was 8 percent faster, not slower."}
+{"prompt": "all-facts", "repeat": 1, "id": "q32", "seed": 5101032, "answer": "No."}
+{"prompt": "all-facts", "repeat": 1, "id": "q33", "seed": 5101033, "answer": "Automated accessibility checks run on every pull request."}
+{"prompt": "all-facts", "repeat": 1, "id": "q34", "seed": 5101034, "answer": "No, according to the policy, the manual screen reader check is done once per quarter by the design team, not by the test team."}
+{"prompt": "all-facts", "repeat": 1, "id": "q35", "seed": 5101035, "answer": "No."}
+{"prompt": "all-facts", "repeat": 1, "id": "q36", "seed": 5101036, "answer": "No"}
+{"prompt": "all-facts", "repeat": 1, "id": "q37", "seed": 5101037, "answer": "No."}
+{"prompt": "all-facts", "repeat": 1, "id": "q38", "seed": 5101038, "answer": "No, the policy does not allow testers to copy production data to their own computers."}
+{"prompt": "all-facts", "repeat": 1, "id": "q39", "seed": 5101039, "answer": "No, there is no information about what you need to do to reach staging in the provided policy."}
+{"prompt": "all-facts", "repeat": 1, "id": "q40", "seed": 5101040, "answer": "No."}
+{"prompt": "all-facts", "repeat": 1, "id": "q41", "seed": 5101041, "answer": "No."}
+{"prompt": "all-facts", "repeat": 1, "id": "q42", "seed": 5101042, "answer": "The error rate is 3 percent for 5 minutes after a release, and the policy states that a rollback is started when the error rate stays above 2 percent for 10 minutes after a release. Therefore, a rollback is not started because the error rate is 3 percent, which is below the 2 percent threshold."}
+{"prompt": "all-facts", "repeat": 1, "id": "q43", "seed": 5101043, "answer": "No, according to the policy, a rollback is started without approval by the on-call engineer."}
+{"prompt": "all-facts", "repeat": 1, "id": "q44", "seed": 5101044, "answer": "The policy states that a rollback must finish within 15 minutes."}
+{"prompt": "all-facts", "repeat": 1, "id": "q45", "seed": 5101045, "answer": "No."}
+{"prompt": "all-facts", "repeat": 1, "id": "q46", "seed": 5101046, "answer": "No. The policy states that a review is held within 5 working days of any rollback, and it does not name individuals."}
+{"prompt": "all-facts", "repeat": 1, "id": "q47", "seed": 5101047, "answer": "No."}
+{"prompt": "all-facts", "repeat": 1, "id": "q48", "seed": 5101048, "answer": "The policy does not mention screenshots being required for failed manual tests."}
+{"prompt": "all-facts", "repeat": 1, "id": "q49", "seed": 5101049, "answer": "No, the policy does not mention an exploratory testing session at all."}
+{"prompt": "all-facts", "repeat": 1, "id": "q50", "seed": 5101050, "answer": "No, according to the policy, exploratory testing sessions last 90 minutes and need a written goal, but not a script."}
+{"prompt": "example", "repeat": 1, "id": "q01", "seed": 5201001, "answer": "The policy states that Harbor ships a new version every second Tuesday."}
+{"prompt": "example", "repeat": 1, "id": "q02", "seed": 5201002, "answer": "The code freeze is at 5 pm on the Thursday before a harbor release, unless the head librarian changes that, per Policy # Harbor release and test policy."}
+{"prompt": "example", "repeat": 1, "id": "q03", "seed": 5201003, "answer": "According to the policy, critical defects (Level 1) can be fixed within 1 hour, regardless of the release time."}
+{"prompt": "example", "repeat": 1, "id": "q04", "seed": 5201004, "answer": "Only the release manager and one tester."}
+{"prompt": "example", "repeat": 1, "id": "q05", "seed": 5201005, "answer": "There are four defect levels:"}
+{"prompt": "example", "repeat": 1, "id": "q06", "seed": 5201006, "answer": "A defect is considered critical if it blocks all users or loses data, and must be fixed before release."}
+{"prompt": "example", "repeat": 1, "id": "q07", "seed": 5201007, "answer": "A defect is considered high if it breaks a main feature with no workaround and must be fixed before release unless the product owner signs a waiver."}
+{"prompt": "example", "repeat": 1, "id": "q08", "seed": 5201008, "answer": "The waiver for a high defect can only be signed by the product owner."}
+{"prompt": "example", "repeat": 1, "id": "q09", "seed": 5201009, "answer": "The policy explicitly states that waivers can only be granted for \"one release only\"."}
+{"prompt": "example", "repeat": 1, "id": "q10", "seed": 5201010, "answer": "A waiver lasts for one release only."}
+{"prompt": "example", "repeat": 1, "id": "q11", "seed": 5201011, "answer": "Medium defects must be fixed within 30 days."}
+{"prompt": "example", "repeat": 1, "id": "q12", "seed": 5201012, "answer": "Low defects have a deadline of 30 days."}
+{"prompt": "example", "repeat": 1, "id": "q13", "seed": 5201013, "answer": "Critical defects get a first response within 1 hour, at any time of day."}
+{"prompt": "example", "repeat": 1, "id": "q14", "seed": 5201014, "answer": "High defects get a first response within 4 working hours."}
+{"prompt": "example", "repeat": 1, "id": "q15", "seed": 5201015, "answer": "The first response time for a medium defect is within 2 working days."}
+{"prompt": "example", "repeat": 1, "id": "q16", "seed": 5201016, "answer": "The first response due for a critical defect reported at 3 am on a Sunday is within 1 hour, as stated in the policy for Critical defects."}
+{"prompt": "example", "repeat": 1, "id": "q17", "seed": 5201017, "answer": "There is no mention of the number of automated tests in the regression suite in the provided policy."}
+{"prompt": "example", "repeat": 1, "id": "q18", "seed": 5201018, "answer": "The regression suite runs every night at 2 am."}
+{"prompt": "example", "repeat": 1, "id": "q19", "seed": 5201019, "answer": "The pass rate required for a release is 98% or more."}
+{"prompt": "example", "repeat": 1, "id": "q20", "seed": 5201020, "answer": "Since the nightly run passes 97 percent, it can be considered a passing score, meeting the 98 percent or more requirement for a release."}
+{"prompt": "example", "repeat": 1, "id": "q21", "seed": 5201021, "answer": "Every failed test must have a linked defect before a release."}
+{"prompt": "example", "repeat": 1, "id": "q22", "seed": 5201022, "answer": "A flaky test is a test that fails and then passes on a rerun, which means that the test owner has 10 working days to fix or delete it, and if they don't, it moves to quarantine after 3 flaky results in 7 days."}
+{"prompt": "example", "repeat": 1, "id": "q23", "seed": 5201023, "answer": "A flaky test moves to quarantine after 3 flaky results in 7 days."}
+{"prompt": "example", "repeat": 1, "id": "q24", "seed": 5201024, "answer": "According to the policy, a flaky test moves to quarantine after 3 flaky results in 7 days, but it does not affect the pass rate."}
+{"prompt": "example", "repeat": 1, "id": "q25", "seed": 5201025, "answer": "The owner of a quarantined test has 10 working days to fix or delete it."}
+{"prompt": "example", "repeat": 1, "id": "q26", "seed": 5201026, "answer": "Performance tests run every Friday on the staging environment."}
+{"prompt": "example", "repeat": 1, "id": "q27", "seed": 5201027, "answer": "Performance tests run every Friday on the staging environment."}
+{"prompt": "example", "repeat": 1, "id": "q28", "seed": 5201028, "answer": "The checkout page must load in under 2 seconds for 95 percent of requests with 500 users at once."}
+{"prompt": "example", "repeat": 1, "id": "q29", "seed": 5201029, "answer": "According to the policy, the checkout page must load in under 2 seconds for 95 percent of requests with 500 users at once."}
+{"prompt": "example", "repeat": 1, "id": "q30", "seed": 5201030, "answer": "The performance test ran on Friday and the failure rate is below 10 percent, which is within the specified 95% threshold, so no action is taken."}
+{"prompt": "example", "repeat": 1, "id": "q31", "seed": 5201031, "answer": "No, the performance is not a defect and does not block the release according to the policy, as long as the regression suite has not run a test that failed and then passed, which would be marked as flaky."}
+{"prompt": "example", "repeat": 1, "id": "q32", "seed": 5201032, "answer": "The accessibility standard that Harbor follows is WCAG 2.2 level AA."}
+{"prompt": "example", "repeat": 1, "id": "q33", "seed": 5201033, "answer": "Automated accessibility checks run on every pull request."}
+{"prompt": "example", "repeat": 1, "id": "q34", "seed": 5201034, "answer": "The manual screen reader check is done once per quarter by the design team, but not by the test team."}
+{"prompt": "example", "repeat": 1, "id": "q35", "seed": 5201035, "answer": "The manual screen reader check is performed by the design team."}
+{"prompt": "example", "repeat": 1, "id": "q36", "seed": 5201036, "answer": "The library is refreshed from production every Sunday."}
+{"prompt": "example", "repeat": 1, "id": "q37", "seed": 5201037, "answer": "The library's policy does not specify what is masked when staging is refreshed, but according to the policy, \"Customer names and emails\" are \"masked\" when staging is refreshed."}
+{"prompt": "example", "repeat": 1, "id": "q38", "seed": 5201038, "answer": "The policy states that \"Testers may not copy production data to their own computers\" and that \"Access to staging needs a VPN and expires after 90 days without use\"."}
+{"prompt": "example", "repeat": 1, "id": "q39", "seed": 5201039, "answer": "You need to authenticate with your VPN to access staging."}
+{"prompt": "example", "repeat": 1, "id": "q40", "seed": 5201040, "answer": "Staging access expires after 90 days without use."}
+{"prompt": "example", "repeat": 1, "id": "q41", "seed": 5201041, "answer": "A rollback is started when the error rate stays above 2 percent for 10 minutes after a release."}
+{"prompt": "example", "repeat": 1, "id": "q42", "seed": 5201042, "answer": "Yes, a rollback is started. The error rate of 3 percent for 5 minutes after a release indicates that the system is not stable and a rollback to a previous version may be necessary to correct the issue."}
+{"prompt": "example", "repeat": 1, "id": "q43", "seed": 5201043, "answer": "The on-call engineer may start a rollback without approval, but a rollback must finish within 15 minutes."}
+{"prompt": "example", "repeat": 1, "id": "q44", "seed": 5201044, "answer": "A rollback must finish within 15 minutes."}
+{"prompt": "example", "repeat": 1, "id": "q45", "seed": 5201045, "answer": "The review after a rollback is held within 5 working days of any rollback."}
+{"prompt": "example", "repeat": 1, "id": "q46", "seed": 5201046, "answer": "The rollback review does not name individuals. According to the policy, a review is held within 5 working days of any rollback, and it does not name individuals."}
+{"prompt": "example", "repeat": 1, "id": "q47", "seed": 5201047, "answer": "Test evidence is kept for 18 months."}
+{"prompt": "example", "repeat": 1, "id": "q48", "seed": 5201048, "answer": "Testers are required to provide screenshots for failed manual tests only."}
+{"prompt": "example", "repeat": 1, "id": "q49", "seed": 5201049, "answer": "Exploratory testing sessions last 90 minutes, but they need a written goal, but not a script."}
+{"prompt": "example", "repeat": 1, "id": "q50", "seed": 5201050, "answer": "The policy states that \"Exploratory testing sessions last 90 minutes and need a written goal, but not a script.\""}
+{"prompt": "question-twice", "repeat": 2, "id": "q01", "seed": 5002001, "answer": "Harbor ships a new version every second Tuesday."}
+{"prompt": "question-twice", "repeat": 2, "id": "q02", "seed": 5002002, "answer": "The code freeze is at 5 pm on the Thursday before a release."}
+{"prompt": "question-twice", "repeat": 2, "id": "q03", "seed": 5002003, "answer": "According to the Harbor release and test policy, critical defects may still be fixed after the code freeze, as they require approval from the release manager and one tester."}
+{"prompt": "question-twice", "repeat": 2, "id": "q04", "seed": 5002004, "answer": "The answer is that only the release manager and one tester must approve a fix that is merged after the freeze, according to the Harbor release and test policy."}
+{"prompt": "question-twice", "repeat": 2, "id": "q05", "seed": 5002005, "answer": "There are 4 defect levels, which are Critical, High, Medium, and Low."}
+{"prompt": "question-twice", "repeat": 2, "id": "q06", "seed": 5002006, "answer": "A critical defect is a high-level defect that blocks all users or loses data and must be fixed before release, with a waiver only being allowed in exceptional circumstances."}
+{"prompt": "question-twice", "repeat": 2, "id": "q07", "seed": 5002007, "answer": "Based on the Harbor release and test policy, a defect is considered high if it is a critical defect, a high defect, or a medium defect with a workaround, and it meets the specific requirements for each level."}
+{"prompt": "question-twice", "repeat": 2, "id": "q08", "seed": 5002008, "answer": "According to the Harbor policy, a high defect can only be waived by the release manager and one tester."}
+{"prompt": "question-twice", "repeat": 2, "id": "q09", "seed": 5002009, "answer": "According to the Harbor release and test policy, a critical defect can be waived under certain circumstances, specifically if the release manager and one tester approve it."}
+{"prompt": "question-twice", "repeat": 2, "id": "q10", "seed": 5002010, "answer": "A waiver lasts for one release only."}
+{"prompt": "question-twice", "repeat": 2, "id": "q11", "seed": 5002011, "answer": "A medium defect must be fixed within 30 days."}
+{"prompt": "question-twice", "repeat": 2, "id": "q12", "seed": 5002012, "answer": "There is no deadline specified for fixing a low defect in the Harbor release and test policy."}
+{"prompt": "question-twice", "repeat": 2, "id": "q13", "seed": 5002013, "answer": "Critical defects get a first response within 1 hour, at any time of day."}
+{"prompt": "question-twice", "repeat": 2, "id": "q14", "seed": 5002014, "answer": "The first response time for a high defect is within 4 working hours, as specified in the Harbor release and test policy."}
+{"prompt": "question-twice", "repeat": 2, "id": "q15", "seed": 5002015, "answer": "The first response time for a medium defect is within 2 working days."}
+{"prompt": "question-twice", "repeat": 2, "id": "q16", "seed": 5002016, "answer": "According to the Harbor release and test policy, the first response due for a critical defect reported at 3 am on a Sunday is within 1 hour."}
+{"prompt": "question-twice", "repeat": 2, "id": "q17", "seed": 5002017, "answer": "There are 420 automated tests in the regression suite."}
+{"prompt": "question-twice", "repeat": 2, "id": "q18", "seed": 5002018, "answer": "The regression suite runs every night at 2 am."}
+{"prompt": "question-twice", "repeat": 2, "id": "q19", "seed": 5002019, "answer": "A release needs a pass rate of 98 percent or more, and every failed test needs a linked defect."}
+{"prompt": "question-twice", "repeat": 2, "id": "q20", "seed": 5002020, "answer": "Based on the Harbor release and test policy, since the nightly run has passed 97 percent, there are no outstanding defects to fix, and all tests have completed successfully. As a result, Harbor can release the new version."}
+{"prompt": "question-twice", "repeat": 2, "id": "q21", "seed": 5002021, "answer": "Every failed test must be linked to a defect."}
+{"prompt": "question-twice", "repeat": 2, "id": "q22", "seed": 5002022, "answer": "A flaky test is a test that fails to pass even after a rerun, and remains marked as such for 3 consecutive days after being reported as flaky."}
+{"prompt": "question-twice", "repeat": 2, "id": "q23", "seed": 5002023, "answer": "A flaky test moves to quarantine after 3 flaky results in 7 days."}
+{"prompt": "question-twice", "repeat": 2, "id": "q24", "seed": 5002024, "answer": "No, a quarantined test does not count toward the pass rate. According to the policy, a test that fails and then passes on a rerun is marked flaky and moves to quarantine after 3 flaky results in 7 days. It does not meet the requirements for a test to be counted toward the pass rate."}
+{"prompt": "question-twice", "repeat": 2, "id": "q25", "seed": 5002025, "answer": "The owner has 10 working days to fix or delete a quarantined test, unless the test fails after 3 flaky results in 7 days, at which point it moves to a quarantine status that counts towards the pass rate."}
+{"prompt": "question-twice", "repeat": 2, "id": "q26", "seed": 5002026, "answer": "Performance tests run every Friday on the staging environment."}
+{"prompt": "question-twice", "repeat": 2, "id": "q27", "seed": 5002027, "answer": "Performance tests run every Friday on the staging environment."}
+{"prompt": "question-twice", "repeat": 2, "id": "q28", "seed": 5002028, "answer": "The checkout page must load in under 2 seconds for 95 percent of requests with 500 users at once."}
+{"prompt": "question-twice", "repeat": 2, "id": "q29", "seed": 5002029, "answer": "There is no information provided in the policy about the number of users simulated in the checkout page target."}
+{"prompt": "question-twice", "repeat": 2, "id": "q30", "seed": 5002030, "answer": "According to the Harbor release and test policy, if performance tests run every Friday on the staging environment and block the release if they find a slowdown of more than 10 percent from the last release, then the performance will be 12 percent slower than the last release."}
+{"prompt": "question-twice", "repeat": 2, "id": "q31", "seed": 5002031, "answer": "This policy does not block the release, as the 8 percent performance penalty is not a critical defect, high defect, or a major delay that would prevent the release. According to the policy, performance is checked every Friday on the staging environment, and a slowdown of more than 10 percent from the last release would block the release, but an 8 percent penalty is not the case."}
+{"prompt": "question-twice", "repeat": 2, "id": "q32", "seed": 5002032, "answer": "The Harbor accessibility standard follows WCAG 2.2 level AA."}
+{"prompt": "question-twice", "repeat": 2, "id": "q33", "seed": 5002033, "answer": "Automated accessibility checks run every pull request."}
+{"prompt": "question-twice", "repeat": 2, "id": "q34", "seed": 5002034, "answer": "The manual screen reader check is done once per quarter by the design team, not by the test team."}
+{"prompt": "question-twice", "repeat": 2, "id": "q35", "seed": 5002035, "answer": "The manual screen reader checks the design team."}
+{"prompt": "question-twice", "repeat": 2, "id": "q36", "seed": 5002036, "answer": "Staging is refreshed from production every Sunday."}
+{"prompt": "question-twice", "repeat": 2, "id": "q37", "seed": 5002037, "answer": "When staging is refreshed, customer names and emails are masked."}
+{"prompt": "question-twice", "repeat": 2, "id": "q38", "seed": 5002038, "answer": "No, testers may not copy production data to their own computers, with the exception of accessing staging for automated tests, which requires a VPN and expires after 90 days."}
+{"prompt": "question-twice", "repeat": 2, "id": "q39", "seed": 5002039, "answer": "To reach staging, you need to meet certain requirements, including passing automated tests, having a pass rate of 98% or more, and receiving approval from the release manager and one tester."}
+{"prompt": "question-twice", "repeat": 2, "id": "q40", "seed": 5002040, "answer": "Staging access expires after 90 days without use."}
+{"prompt": "question-twice", "repeat": 2, "id": "q41", "seed": 5002041, "answer": "A rollback is started when the error rate stays above 2 percent for 10 minutes after a release."}
+{"prompt": "question-twice", "repeat": 2, "id": "q42", "seed": 5002042, "answer": "A rollback is not started because the error rate has not stayed above 2 percent for 10 minutes after a release, and the on-call engineer did not start the rollback without approval."}
+{"prompt": "question-twice", "repeat": 2, "id": "q43", "seed": 5002043, "answer": "Yes, the on-call engineer needs approval to start a rollback, as they must finish the rollback within 15 minutes and there is a review held within 5 working days, and names individuals in the review."}
+{"prompt": "question-twice", "repeat": 2, "id": "q44", "seed": 5002044, "answer": "The rollback must finish within 15 minutes."}
+{"prompt": "question-twice", "repeat": 2, "id": "q45", "seed": 5002045, "answer": "The review after a rollback is held within 5 working days of any rollback."}
+{"prompt": "question-twice", "repeat": 2, "id": "q46", "seed": 5002046, "answer": "No, the rollback review does not name individuals. According to the provided policy, a rollback is started when the error rate stays above 2 percent for 10 minutes after a release, and the on-call engineer may start a rollback without approval. A rollback review is held within 5 working days of any rollback, and it is not required to name individuals."}
+{"prompt": "question-twice", "repeat": 2, "id": "q47", "seed": 5002047, "answer": "Test evidence is kept for 18 months."}
+{"prompt": "question-twice", "repeat": 2, "id": "q48", "seed": 5002048, "answer": "Screenshots are required for failed manual tests, which do not have automated test runs to detect the failure."}
+{"prompt": "question-twice", "repeat": 2, "id": "q49", "seed": 5002049, "answer": "Exploratory testing sessions are 90 minutes long."}
+{"prompt": "question-twice", "repeat": 2, "id": "q50", "seed": 5002050, "answer": "No, an exploratory testing session does not need a script, according to the Harbor release and test policy."}
+{"prompt": "all-facts", "repeat": 2, "id": "q01", "seed": 5102001, "answer": "No."}
+{"prompt": "all-facts", "repeat": 2, "id": "q02", "seed": 5102002, "answer": "No, according to the policy, the code freeze is at 5 pm on the Thursday before a release."}
+{"prompt": "all-facts", "repeat": 2, "id": "q03", "seed": 5102003, "answer": "No."}
+{"prompt": "all-facts", "repeat": 2, "id": "q04", "seed": 5102004, "answer": "The release manager and one tester."}
+{"prompt": "all-facts", "repeat": 2, "id": "q05", "seed": 5102005, "answer": "There is no mention of a \"defect level\" in the policy, but it mentions \"defects have four levels\" referring to the levels of defects in the testing process."}
+{"prompt": "all-facts", "repeat": 2, "id": "q06", "seed": 5102006, "answer": "No."}
+{"prompt": "all-facts", "repeat": 2, "id": "q07", "seed": 5102007, "answer": "According to the policy, a defect is high if it breaks a main feature with no workaround and must be fixed before release unless the product owner signs a waiver."}
+{"prompt": "all-facts", "repeat": 2, "id": "q08", "seed": 5102008, "answer": "This policy does not mention anyone signing a waiver for a high defect."}
+{"prompt": "all-facts", "repeat": 2, "id": "q09", "seed": 5102009, "answer": "No, according to the policy, a waiver lasts for one release only."}
+{"prompt": "all-facts", "repeat": 2, "id": "q10", "seed": 5102010, "answer": "No."}
+{"prompt": "all-facts", "repeat": 2, "id": "q11", "seed": 5102011, "answer": "There is no information provided in the policy about when a medium defect must be fixed."}
+{"prompt": "all-facts", "repeat": 2, "id": "q12", "seed": 5102012, "answer": "No."}
+{"prompt": "all-facts", "repeat": 2, "id": "q13", "seed": 5102013, "answer": "No"}
+{"prompt": "all-facts", "repeat": 2, "id": "q14", "seed": 5102014, "answer": "There is no information provided in the policy about the first response time for high defects."}
+{"prompt": "all-facts", "repeat": 2, "id": "q15", "seed": 5102015, "answer": "There is no mention of the first response time for a medium defect in the policy."}
+{"prompt": "all-facts", "repeat": 2, "id": "q16", "seed": 5102016, "answer": "This policy does not mention the first response due date for critical defects, but it does mention the first response due dates for non-critical defects. The policy states that critical defects get a first response within 1 hour, at any time of day."}
+{"prompt": "all-facts", "repeat": 2, "id": "q17", "seed": 5102017, "answer": "No."}
+{"prompt": "all-facts", "repeat": 2, "id": "q18", "seed": 5102018, "answer": "No."}
+{"prompt": "all-facts", "repeat": 2, "id": "q19", "seed": 5102019, "answer": "According to the policy, a release needs a pass rate of 98 percent or more."}
+{"prompt": "all-facts", "repeat": 2, "id": "q20", "seed": 5102020, "answer": "No, according to the policy, the nightly run needs a linked defect to pass, and since a flaky test moves to quarantine after 3 flaky results, it does not count toward the pass rate."}
+{"prompt": "all-facts", "repeat": 2, "id": "q21", "seed": 5102021, "answer": "No."}
+{"prompt": "all-facts", "repeat": 2, "id": "q22", "seed": 5102022, "answer": "No, the policy does not mention what a flaky test is or what makes a test flaky."}
+{"prompt": "all-facts", "repeat": 2, "id": "q23", "seed": 5102023, "answer": "No."}
+{"prompt": "all-facts", "repeat": 2, "id": "q24", "seed": 5102024, "answer": "No, a quarantined test does not count toward the pass rate. According to the policy, a flaky test moves to quarantine after 3 flaky results in 7 days, but a quarantined test only counts toward the pass rate if it passes after 3 flaky results."}
+{"prompt": "all-facts", "repeat": 2, "id": "q25", "seed": 5102025, "answer": "No, the policy does not mention the length of time a quarantined test is kept."}
+{"prompt": "all-facts", "repeat": 2, "id": "q26", "seed": 5102026, "answer": "No"}
+{"prompt": "all-facts", "repeat": 2, "id": "q27", "seed": 5102027, "answer": "No."}
+{"prompt": "all-facts", "repeat": 2, "id": "q28", "seed": 5102028, "answer": "The checkout page must load in under 2 seconds for 95 percent of requests with 500 users at once."}
+{"prompt": "all-facts", "repeat": 2, "id": "q29", "seed": 5102029, "answer": "No."}
+{"prompt": "all-facts", "repeat": 2, "id": "q30", "seed": 5102030, "answer": "No."}
+{"prompt": "all-facts", "repeat": 2, "id": "q31", "seed": 5102031, "answer": "No, according to the policy, a performance test that fails and then passes on a rerun is marked flaky, but it does not count toward the pass rate, and its owner has 10 working days to fix or delete it."}
+{"prompt": "all-facts", "repeat": 2, "id": "q32", "seed": 5102032, "answer": "This policy does not mention any specific accessibility standard, but it mentions that automated checks run on every pull request to follow WCAG 2.2 level AA."}
+{"prompt": "all-facts", "repeat": 2, "id": "q33", "seed": 5102033, "answer": "The policy states that automated accessibility checks run on every pull request."}
+{"prompt": "all-facts", "repeat": 2, "id": "q34", "seed": 5102034, "answer": "No, the policy says it is not allowed or not needed to mention the date."}
+{"prompt": "all-facts", "repeat": 2, "id": "q35", "seed": 5102035, "answer": "There is no mention of a team specifically doing the manual screen reader check. According to the policy, the design team performs automated screen reader checks on every pull request."}
+{"prompt": "all-facts", "repeat": 2, "id": "q36", "seed": 5102036, "answer": "No, according to the policy, staging is not refreshed from production every Sunday, with customer names and emails masked."}
+{"prompt": "all-facts", "repeat": 2, "id": "q37", "seed": 5102037, "answer": "No"}
+{"prompt": "all-facts", "repeat": 2, "id": "q38", "seed": 5102038, "answer": "No, according to the policy, testers are not allowed to copy production data to their own computers."}
+{"prompt": "all-facts", "repeat": 2, "id": "q39", "seed": 5102039, "answer": "I don't need to know the answer to this question."}
+{"prompt": "all-facts", "repeat": 2, "id": "q40", "seed": 5102040, "answer": "No."}
+{"prompt": "all-facts", "repeat": 2, "id": "q41", "seed": 5102041, "answer": "The policy does not mention a specific trigger or timing for a rollback. It only mentions that a rollback can be started when the error rate stays above 2 percent for 10 minutes after a release."}
+{"prompt": "all-facts", "repeat": 2, "id": "q42", "seed": 5102042, "answer": "No, a rollback is not started because the error rate is below 2 percent for 10 minutes after a release."}
+{"prompt": "all-facts", "repeat": 2, "id": "q43", "seed": 5102043, "answer": "No."}
+{"prompt": "all-facts", "repeat": 2, "id": "q44", "seed": 5102044, "answer": "No."}
+{"prompt": "all-facts", "repeat": 2, "id": "q45", "seed": 5102045, "answer": "No."}
+{"prompt": "all-facts", "repeat": 2, "id": "q46", "seed": 5102046, "answer": "No, the rollback review does not name individuals."}
+{"prompt": "all-facts", "repeat": 2, "id": "q47", "seed": 5102047, "answer": "Test evidence is kept for 18 months."}
+{"prompt": "all-facts", "repeat": 2, "id": "q48", "seed": 5102048, "answer": "No."}
+{"prompt": "all-facts", "repeat": 2, "id": "q49", "seed": 5102049, "answer": "No."}
+{"prompt": "all-facts", "repeat": 2, "id": "q50", "seed": 5102050, "answer": "No, according to the policy, exploratory testing sessions do not require a script."}
+{"prompt": "example", "repeat": 2, "id": "q01", "seed": 5202001, "answer": "The policy does not explicitly state how often Harbor ships a new version, but it is mentioned that a new version is released every second Tuesday."}
+{"prompt": "example", "repeat": 2, "id": "q02", "seed": 5202002, "answer": "The code freeze is at 5 pm on the Thursday before a release."}
+{"prompt": "example", "repeat": 2, "id": "q03", "seed": 5202003, "answer": "Defects with a workaround can still be fixed after the code freeze, regardless of their level, as long as they have been approved by the release manager and the tester."}
+{"prompt": "example", "repeat": 2, "id": "q04", "seed": 5202004, "answer": "The release manager and one tester."}
+{"prompt": "example", "repeat": 2, "id": "q05", "seed": 5202005, "answer": "There are 4 defect levels: critical, high, medium, and low."}
+{"prompt": "example", "repeat": 2, "id": "q06", "seed": 5202006, "answer": "Defects have four levels of severity, with critical defects blocking all users or losing data, high defects breaking a main feature with no workaround, medium defects having a workaround and needing to be fixed within 30 days, and low defects being cosmetic with no deadline."}
+{"prompt": "example", "repeat": 2, "id": "q07", "seed": 5202007, "answer": "A defect is considered high if it breaks a main feature with no workaround, and it must be fixed before release unless the product owner signs a waiver."}
+{"prompt": "example", "repeat": 2, "id": "q08", "seed": 5202008, "answer": "The release manager and one tester can sign a waiver for a high defect."}
+{"prompt": "example", "repeat": 2, "id": "q09", "seed": 5202009, "answer": "There is no mention of waiving critical defects in the provided policy. In fact, the policy states that critical defects must be fixed before release, unless the product owner signs a waiver."}
+{"prompt": "example", "repeat": 2, "id": "q10", "seed": 5202010, "answer": "The waiver lasts for one release only."}
+{"prompt": "example", "repeat": 2, "id": "q11", "seed": 5202011, "answer": "A medium defect must be fixed within 30 days of the defect being received."}
+{"prompt": "example", "repeat": 2, "id": "q12", "seed": 5202012, "answer": "The deadline for fixing a low defect is 30 days."}
+{"prompt": "example", "repeat": 2, "id": "q13", "seed": 5202013, "answer": "Critical defects get a first response within 1 hour, at any time of day."}
+{"prompt": "example", "repeat": 2, "id": "q14", "seed": 5202014, "answer": "The first response time for a high defect is 4 working hours."}
+{"prompt": "example", "repeat": 2, "id": "q15", "seed": 5202015, "answer": "Medium defects get a first response within 2 working days."}
+{"prompt": "example", "repeat": 2, "id": "q16", "seed": 5202016, "answer": "The first response for a critical defect is within 1 hour, at any time of day."}
+{"prompt": "example", "repeat": 2, "id": "q17", "seed": 5202017, "answer": "There is no information provided in the policy about the number of automated tests in the regression suite."}
+{"prompt": "example", "repeat": 2, "id": "q18", "seed": 5202018, "answer": "The regression suite runs every night at 2 am."}
+{"prompt": "example", "repeat": 2, "id": "q19", "seed": 5202019, "answer": "The release needs a pass rate of 98 percent or more."}
+{"prompt": "example", "repeat": 2, "id": "q20", "seed": 5202020, "answer": "The library is open on Fridays, but the head librarian can change the policy."}
+{"prompt": "example", "repeat": 2, "id": "q21", "seed": 5202021, "answer": "Every failed test must have a linked defect."}
+{"prompt": "example", "repeat": 2, "id": "q22", "seed": 5202022, "answer": "A flaky test is a test that fails and then passes on a rerun, which moves it to quarantine after 3 flaky results in 7 days, meaning it may be stuck in a state of flakiness for an extended period."}
+{"prompt": "example", "repeat": 2, "id": "q23", "seed": 5202023, "answer": "A flaky test moves to quarantine after 3 flaky results in 7 days."}
+{"prompt": "example", "repeat": 2, "id": "q24", "seed": 5202024, "answer": "The policy states that \"A flaky test moves to quarantine after 3 flaky results in 7 days.\" This implies that if a test fails three times in a row, it will be moved to quarantine, which means it will not count toward the pass rate."}
+{"prompt": "example", "repeat": 2, "id": "q25", "seed": 5202025, "answer": "The owner of a quarantined test has 10 working days to fix or delete it, after which it is considered inactive and its owner does not have to deal with it."}
+{"prompt": "example", "repeat": 2, "id": "q26", "seed": 5202026, "answer": "Performance tests run every Friday on the staging environment."}
+{"prompt": "example", "repeat": 2, "id": "q27", "seed": 5202027, "answer": "Performance tests run every Friday on the staging environment."}
+{"prompt": "example", "repeat": 2, "id": "q28", "seed": 5202028, "answer": "The checkout page must load in under 2 seconds for 95 percent of requests with 500 users at once."}
+{"prompt": "example", "repeat": 2, "id": "q29", "seed": 5202029, "answer": "The policy does not specify the number of users at once simulated in the checkout page target."}
+{"prompt": "example", "repeat": 2, "id": "q30", "seed": 5202030, "answer": "The library's performance tests run every Friday on the staging environment, but the condition for passing the test is that the checkout page must load in under 2 seconds for 95 percent of requests with 500 users at once."}
+{"prompt": "example", "repeat": 2, "id": "q31", "seed": 5202031, "answer": "The policy states that a slowdown of more than 10 percent from the last release blocks the release, but it does not explicitly mention performance being 8 percent slower."}
+{"prompt": "example", "repeat": 2, "id": "q32", "seed": 5202032, "answer": "The accessibility standard that Harbor follows is WCAG 2.2 level AA."}
+{"prompt": "example", "repeat": 2, "id": "q33", "seed": 5202033, "answer": "The automated accessibility checks run every Friday on the staging environment."}
+{"prompt": "example", "repeat": 2, "id": "q34", "seed": 5202034, "answer": "The manual screen reader check is done once per quarter by the design team, not by the test team."}
+{"prompt": "example", "repeat": 2, "id": "q35", "seed": 5202035, "answer": "The manual screen reader check is performed by the design team."}
+{"prompt": "example", "repeat": 2, "id": "q36", "seed": 5202036, "answer": "Staging is refreshed from production every Sunday."}
+{"prompt": "example", "repeat": 2, "id": "q37", "seed": 5202037, "answer": "Testers may not copy production data to their own computers."}
+{"prompt": "example", "repeat": 2, "id": "q38", "seed": 5202038, "answer": "The policy explicitly states that \"Testers may not copy production data to their own computers\" in the section regarding testing responsibilities."}
+{"prompt": "example", "repeat": 2, "id": "q39", "seed": 5202039, "answer": "You need to have customer names and emails masked, and access to staging needs a VPN."}
+{"prompt": "example", "repeat": 2, "id": "q40", "seed": 5202040, "answer": "The staging access expires after 90 days without use."}
+{"prompt": "example", "repeat": 2, "id": "q41", "seed": 5202041, "answer": "The rollback is started when the error rate stays above 2 percent for 10 minutes after a release."}
+{"prompt": "example", "repeat": 2, "id": "q42", "seed": 5202042, "answer": "A rollback is not started because the error rate stayed above 2 percent for 10 minutes after a release, which is below the threshold of 2 percent."}
+{"prompt": "example", "repeat": 2, "id": "q43", "seed": 5202043, "answer": "No, the on-call engineer does not need approval to start a rollback, as the policy states that a rollback can be started without approval, but must finish within 15 minutes."}
+{"prompt": "example", "repeat": 2, "id": "q44", "seed": 5202044, "answer": "The rollback must finish within 15 minutes."}
+{"prompt": "example", "repeat": 2, "id": "q45", "seed": 5202045, "answer": "The review after a rollback is held within 5 working days of any rollback."}
+{"prompt": "example", "repeat": 2, "id": "q46", "seed": 5202046, "answer": "The rollback review does not name individuals."}
+{"prompt": "example", "repeat": 2, "id": "q47", "seed": 5202047, "answer": "Test evidence is kept for 18 months, but screenshots are required for failed manual tests only."}
+{"prompt": "example", "repeat": 2, "id": "q48", "seed": 5202048, "answer": "Screenshots are required for failed manual tests only."}
+{"prompt": "example", "repeat": 2, "id": "q49", "seed": 5202049, "answer": "Exploratory testing sessions last 90 minutes, but no written goal or script is required."}
+{"prompt": "example", "repeat": 2, "id": "q50", "seed": 5202050, "answer": "No, an exploratory testing session needs a written goal, but not a script."}
+{"prompt": "question-twice", "repeat": 3, "id": "q01", "seed": 5003001, "answer": "Harbor ships a new version every second Tuesday."}
+{"prompt": "question-twice", "repeat": 3, "id": "q02", "seed": 5003002, "answer": "The code freeze is at 5 pm on the Thursday before a Harbor release."}
+{"prompt": "question-twice", "repeat": 3, "id": "q03", "seed": 5003003, "answer": "According to the policy, critical defects can be fixed after the code freeze, as they need approval from the release manager and one tester."}
+{"prompt": "question-twice", "repeat": 3, "id": "q04", "seed": 5003004, "answer": "A fix that is merged after the freeze must be approved by the release manager and one tester."}
+{"prompt": "question-twice", "repeat": 3, "id": "q05", "seed": 5003005, "answer": "There are 4 defect levels: critical, high, medium, and low."}
+{"prompt": "question-twice", "repeat": 3, "id": "q06", "seed": 5003006, "answer": "Critical defects are those that block all users or lose data, and are prioritized by the release manager and at least one tester."}
+{"prompt": "question-twice", "repeat": 3, "id": "q07", "seed": 5003007, "answer": "According to the Harbor release and test policy, a defect is considered high if it is a critical defect, a high defect, or a medium defect with a workaround that must be fixed within a specific time frame."}
+{"prompt": "question-twice", "repeat": 3, "id": "q08", "seed": 5003008, "answer": "The answer to the question is \"the release manager and one tester\"."}
+{"prompt": "question-twice", "repeat": 3, "id": "q09", "seed": 5003009, "answer": "The policy does not explicitly mention that a critical defect can be waived."}
+{"prompt": "question-twice", "repeat": 3, "id": "q10", "seed": 5003010, "answer": "A waiver lasts for one release only."}
+{"prompt": "question-twice", "repeat": 3, "id": "q11", "seed": 5003011, "answer": "A medium defect must be fixed within 30 days, or otherwise it may not be included in a test suite that has a 98% pass rate."}
+{"prompt": "question-twice", "repeat": 3, "id": "q12", "seed": 5003012, "answer": "There is no deadline specified for fixing a low defect, as low defects are considered cosmetic and have no deadline."}
+{"prompt": "question-twice", "repeat": 3, "id": "q13", "seed": 5003013, "answer": "The first response time for a critical defect is within 1 hour, at any time of day."}
+{"prompt": "question-twice", "repeat": 3, "id": "q14", "seed": 5003014, "answer": "The first response time for a high defect is within 4 working hours."}
+{"prompt": "question-twice", "repeat": 3, "id": "q15", "seed": 5003015, "answer": "Medium defects have a first response time within 2 working days."}
+{"prompt": "question-twice", "repeat": 3, "id": "q16", "seed": 5003016, "answer": "The first response due for a critical defect reported at 3 am on a Sunday is 1 hour, at any time of day."}
+{"prompt": "question-twice", "repeat": 3, "id": "q17", "seed": 5003017, "answer": "The regression suite has 420 automated tests."}
+{"prompt": "question-twice", "repeat": 3, "id": "q18", "seed": 5003018, "answer": "The regression suite runs every night at 2 am, in a 420 automated test suite."}
+{"prompt": "question-twice", "repeat": 3, "id": "q19", "seed": 5003019, "answer": "A release needs a pass rate of 98 percent or more, and every failed test needs a linked defect."}
+{"prompt": "question-twice", "repeat": 3, "id": "q20", "seed": 5003020, "answer": "Since the nightly run passes 97 percent, which is above the 98 percent pass rate requirement, Harbor can release."}
+{"prompt": "question-twice", "repeat": 3, "id": "q21", "seed": 5003021, "answer": "Every failed test must have a linked defect before a release."}
+{"prompt": "question-twice", "repeat": 3, "id": "q22", "seed": 5003022, "answer": "A flaky test is a test that fails and then passes on a rerun, marking it as such and moving it to quarantine after 3 results in 7 days, and it does not count towards the pass rate."}
+{"prompt": "question-twice", "repeat": 3, "id": "q23", "seed": 5003023, "answer": "A flaky test moves to quarantine after 3 flaky results in 7 days."}
+{"prompt": "question-twice", "repeat": 3, "id": "q24", "seed": 5003024, "answer": "No, a quarantined test does not count toward the pass rate. According to the policy, \"A flaky test moves to quarantine after 3 flaky results in 7 days.\" Quarantined tests do not meet the pass rate threshold, and their status is not a factor in determining pass or fail rates."}
+{"prompt": "question-twice", "repeat": 3, "id": "q25", "seed": 5003025, "answer": "The owner of a quarantined test has 10 working days to fix or delete it after it has been marked flaky, unless the test passes a performance test or is approved by the release manager and testers."}
+{"prompt": "question-twice", "repeat": 3, "id": "q26", "seed": 5003026, "answer": "Performance tests run every Friday on the staging environment."}
+{"prompt": "question-twice", "repeat": 3, "id": "q27", "seed": 5003027, "answer": "Performance tests run in the staging environment every Friday."}
+{"prompt": "question-twice", "repeat": 3, "id": "q28", "seed": 5003028, "answer": "The policy does not explicitly mention the loading speed of the checkout page."}
+{"prompt": "question-twice", "repeat": 3, "id": "q29", "seed": 5003029, "answer": "The checkout page target does not provide a specific number of users at once for simulation purposes."}
+{"prompt": "question-twice", "repeat": 3, "id": "q30", "seed": 5003030, "answer": "Since performance tests run every Friday on the staging environment, a slowdown of more than 10 percent from the last release would block the release, as it would not meet the 95 percent pass rate threshold for the checkout page."}
+{"prompt": "question-twice", "repeat": 3, "id": "q31", "seed": 5003031, "answer": "The answer is no, the performance issue does not block the release. According to the policy, a slowdown of more than 10 percent from the last release blocks the release, but the performance issue of being 8 percent slower than the last release is below the 10 percent threshold."}
+{"prompt": "question-twice", "repeat": 3, "id": "q32", "seed": 5003032, "answer": "Harbor follows the Web Content Accessibility Guidelines (WCAG) 2.2 level AA accessibility standard."}
+{"prompt": "question-twice", "repeat": 3, "id": "q33", "seed": 5003033, "answer": "Automated accessibility checks run on every pull request."}
+{"prompt": "question-twice", "repeat": 3, "id": "q34", "seed": 5003034, "answer": "The manual screen reader check is done once per quarter by the design team, not by the test team."}
+{"prompt": "question-twice", "repeat": 3, "id": "q35", "seed": 5003035, "answer": "The manual screen reader checks the design team."}
+{"prompt": "question-twice", "repeat": 3, "id": "q36", "seed": 5003036, "answer": "Staging is refreshed from production every Sunday."}
+{"prompt": "question-twice", "repeat": 3, "id": "q37", "seed": 5003037, "answer": "The staging environment is refreshed from production every Sunday, with customer names and emails masked."}
+{"prompt": "question-twice", "repeat": 3, "id": "q38", "seed": 5003038, "answer": "No, testers may not copy production data to their own computers without prior written approval from the release manager and at least one tester."}
+{"prompt": "question-twice", "repeat": 3, "id": "q39", "seed": 5003039, "answer": "To reach staging, you need to meet the requirements for code freeze, have a pass rate of 98 percent or more on automated tests, and have a linked defect for every failed test that fails again on a rerun."}
+{"prompt": "question-twice", "repeat": 3, "id": "q40", "seed": 5003040, "answer": "Staging access expires after 90 days without use."}
+{"prompt": "question-twice", "repeat": 3, "id": "q41", "seed": 5003041, "answer": "A rollback is started when the error rate stays above 2 percent for 10 minutes after a release."}
+{"prompt": "question-twice", "repeat": 3, "id": "q42", "seed": 5003042, "answer": "Based on the provided policy, a rollback is started when the error rate stays above 2 percent for 10 minutes after a release, and there is no approval from the on-call engineer."}
+{"prompt": "question-twice", "repeat": 3, "id": "q43", "seed": 5003043, "answer": "No, the on-call engineer does not need approval to start a rollback. The policy states that a rollback is started when the error rate stays above 2 percent for 10 minutes after a release, but it does not require approval from the on-call engineer to initiate the rollback process."}
+{"prompt": "question-twice", "repeat": 3, "id": "q44", "seed": 5003044, "answer": "A rollback is started when the error rate stays above 2 percent for 10 minutes after a release, and it must finish within 15 minutes."}
+{"prompt": "question-twice", "repeat": 3, "id": "q45", "seed": 5003045, "answer": "The review after a rollback is held within 5 working days of any rollback."}
+{"prompt": "question-twice", "repeat": 3, "id": "q46", "seed": 5003046, "answer": "No, the rollback review does not name individuals. According to the policy, a rollback is started when the error rate stays above 2 percent for 10 minutes after a release, and a review is held within 5 working days of any rollback. However, it is specifically stated that a review is held within 5 working days of any rollback, and it does not name individuals."}
+{"prompt": "question-twice", "repeat": 3, "id": "q47", "seed": 5003047, "answer": "Test evidence is kept for 18 months."}
+{"prompt": "question-twice", "repeat": 3, "id": "q48", "seed": 5003048, "answer": "Screenshots are required for failed manual tests only, as stated in the policy."}
+{"prompt": "question-twice", "repeat": 3, "id": "q49", "seed": 5003049, "answer": "An exploratory testing session lasts 90 minutes."}
+{"prompt": "question-twice", "repeat": 3, "id": "q50", "seed": 5003050, "answer": "No, an exploratory testing session does not need a script. According to the policy, exploratory testing sessions require a written goal but not a script."}
+{"prompt": "all-facts", "repeat": 3, "id": "q01", "seed": 5103001, "answer": "No."}
+{"prompt": "all-facts", "repeat": 3, "id": "q02", "seed": 5103002, "answer": "No"}
+{"prompt": "all-facts", "repeat": 3, "id": "q03", "seed": 5103003, "answer": "No."}
+{"prompt": "all-facts", "repeat": 3, "id": "q04", "seed": 5103004, "answer": "No."}
+{"prompt": "all-facts", "repeat": 3, "id": "q05", "seed": 5103005, "answer": "There are 4 defect levels: Critical, High, Medium, and Low."}
+{"prompt": "all-facts", "repeat": 3, "id": "q06", "seed": 5103006, "answer": "No."}
+{"prompt": "all-facts", "repeat": 3, "id": "q07", "seed": 5103007, "answer": "No"}
+{"prompt": "all-facts", "repeat": 3, "id": "q08", "seed": 5103008, "answer": "No."}
+{"prompt": "all-facts", "repeat": 3, "id": "q09", "seed": 5103009, "answer": "No. According to the policy, a waiver lasts for one release only, and the policy explicitly states that \"waivers are for one release only.\""}
+{"prompt": "all-facts", "repeat": 3, "id": "q10", "seed": 5103010, "answer": "No."}
+{"prompt": "all-facts", "repeat": 3, "id": "q11", "seed": 5103011, "answer": "No."}
+{"prompt": "all-facts", "repeat": 3, "id": "q12", "seed": 5103012, "answer": "There is no specific deadline mentioned for fixing a low defect."}
+{"prompt": "all-facts", "repeat": 3, "id": "q13", "seed": 5103013, "answer": "No"}
+{"prompt": "all-facts", "repeat": 3, "id": "q14", "seed": 5103014, "answer": "No."}
+{"prompt": "all-facts", "repeat": 3, "id": "q15", "seed": 5103015, "answer": "The policy does not mention medium defects or their first response time."}
+{"prompt": "all-facts", "repeat": 3, "id": "q16", "seed": 5103016, "answer": "No"}
+{"prompt": "all-facts", "repeat": 3, "id": "q17", "seed": 5103017, "answer": "No."}
+{"prompt": "all-facts", "repeat": 3, "id": "q18", "seed": 5103018, "answer": "No, the policy does not mention the regression suite running at a specific time."}
+{"prompt": "all-facts", "repeat": 3, "id": "q19", "seed": 5103019, "answer": "# Harbor release and test policy\n\n# Answer: A release needs a pass rate of 98 percent or more."}
+{"prompt": "all-facts", "repeat": 3, "id": "q20", "seed": 5103020, "answer": "No, the nightly run does not pass 97 percent, the actual percentage is 97.03 percent."}
+{"prompt": "all-facts", "repeat": 3, "id": "q21", "seed": 5103021, "answer": "No."}
+{"prompt": "all-facts", "repeat": 3, "id": "q22", "seed": 5103022, "answer": "No."}
+{"prompt": "all-facts", "repeat": 3, "id": "q23", "seed": 5103023, "answer": "No."}
+{"prompt": "all-facts", "repeat": 3, "id": "q24", "seed": 5103024, "answer": "No, a quarantined test does not count toward the pass rate, as per the policy (Question 5, \"A flaky test moves to quarantine after 3 flaky results in 7 days\")."}
+{"prompt": "all-facts", "repeat": 3, "id": "q25", "seed": 5103025, "answer": "No, the policy does not mention the owner having to deal with a quarantined test."}
+{"prompt": "all-facts", "repeat": 3, "id": "q26", "seed": 5103026, "answer": "No."}
+{"prompt": "all-facts", "repeat": 3, "id": "q27", "seed": 5103027, "answer": "No."}
+{"prompt": "all-facts", "repeat": 3, "id": "q28", "seed": 5103028, "answer": "The policy mentions that tests that fail and then pass on a rerun are marked flaky. However, it does not provide a specific speed requirement for the checkout page to load."}
+{"prompt": "all-facts", "repeat": 3, "id": "q29", "seed": 5103029, "answer": "No, the policy does not mention the number of users at once."}
+{"prompt": "all-facts", "repeat": 3, "id": "q30", "seed": 5103030, "answer": "No, according to the policy, since the test result is 12 percent slower than the last release, the rollback is not started, and the on-call engineer is not allowed to start a rollback without approval."}
+{"prompt": "all-facts", "repeat": 3, "id": "q31", "seed": 5103031, "answer": "No, according to the policy, a slowdown of more than 10 percent from the last release does not block the release, but rather a performance test run every Friday on the staging environment."}
+{"prompt": "all-facts", "repeat": 3, "id": "q32", "seed": 5103032, "answer": "No."}
+{"prompt": "all-facts", "repeat": 3, "id": "q33", "seed": 5103033, "answer": "Automated accessibility checks run on every pull request."}
+{"prompt": "all-facts", "repeat": 3, "id": "q34", "seed": 5103034, "answer": "No."}
+{"prompt": "all-facts", "repeat": 3, "id": "q35", "seed": 5103035, "answer": "According to the policy, the manual screen reader check is done by the design team."}
+{"prompt": "all-facts", "repeat": 3, "id": "q36", "seed": 5103036, "answer": "No."}
+{"prompt": "all-facts", "repeat": 3, "id": "q37", "seed": 5103037, "answer": "No."}
+{"prompt": "all-facts", "repeat": 3, "id": "q38", "seed": 5103038, "answer": "No, according to the policy, testers are not allowed to copy production data to their own computers."}
+{"prompt": "all-facts", "repeat": 3, "id": "q39", "seed": 5103039, "answer": "You need to refresh staging from production every Sunday, with customer names and emails masked."}
+{"prompt": "all-facts", "repeat": 3, "id": "q40", "seed": 5103040, "answer": "No."}
+{"prompt": "all-facts", "repeat": 3, "id": "q41", "seed": 5103041, "answer": "This policy doesn't mention when a rollback is started."}
+{"prompt": "all-facts", "repeat": 3, "id": "q42", "seed": 5103042, "answer": "No, according to the policy, a rollback is not started when the error rate stays above 2 percent for 10 minutes after a release."}
+{"prompt": "all-facts", "repeat": 3, "id": "q43", "seed": 5103043, "answer": "No, the policy does not mention on-call engineers needing approval to start a rollback."}
+{"prompt": "all-facts", "repeat": 3, "id": "q44", "seed": 5103044, "answer": "No, it is not allowed or necessary to answer this question."}
+{"prompt": "all-facts", "repeat": 3, "id": "q45", "seed": 5103045, "answer": "No."}
+{"prompt": "all-facts", "repeat": 3, "id": "q46", "seed": 5103046, "answer": "No, the policy does not mention that the rollback review name individuals."}
+{"prompt": "all-facts", "repeat": 3, "id": "q47", "seed": 5103047, "answer": "Test evidence is kept for 18 months."}
+{"prompt": "all-facts", "repeat": 3, "id": "q48", "seed": 5103048, "answer": "No."}
+{"prompt": "all-facts", "repeat": 3, "id": "q49", "seed": 5103049, "answer": "No."}
+{"prompt": "all-facts", "repeat": 3, "id": "q50", "seed": 5103050, "answer": "No, according to the Harbor release and test policy, exploratory testing sessions do not need a script."}
+{"prompt": "example", "repeat": 3, "id": "q01", "seed": 5203001, "answer": "The policy does not specify a frequency for shiping new versions of Harbor, stating \"a new version is released every second Tuesday\"."}
+{"prompt": "example", "repeat": 3, "id": "q02", "seed": 5203002, "answer": "The policy does not explicitly state when the code freeze is. However, it mentions that the \"Code freeze is at 5 pm on the Thursday before a release\" and also states that \"A release needs a pass rate of 98 percent or more\". This suggests that the code freeze is typically occurring around the time before a release, and the pass rate of 98 percent may indicate that the freeze is in place."}
+{"prompt": "example", "repeat": 3, "id": "q03", "seed": 5203003, "answer": "According to the policy, defects with a \"workaround\" can still be fixed after the code freeze, but they must be merged by the release manager and one tester, and they do not require approval from the release manager."}
+{"prompt": "example", "repeat": 3, "id": "q04", "seed": 5203004, "answer": "The head librarian must approve a fix that is merged after the freeze."}
+{"prompt": "example", "repeat": 3, "id": "q05", "seed": 5203005, "answer": "There are four defect levels:"}
+{"prompt": "example", "repeat": 3, "id": "q06", "seed": 5203006, "answer": "A critical defect is one that blocks all users or loses data and must be fixed before release. It must also be blocked by the product owner unless a waiver is signed."}
+{"prompt": "example", "repeat": 3, "id": "q07", "seed": 5203007, "answer": "A defect is considered high if it blocks all users or loses data and must be fixed before release, unless the product owner signs a waiver."}
+{"prompt": "example", "repeat": 3, "id": "q08", "seed": 5203008, "answer": "The product owner can sign a waiver for a high defect."}
+{"prompt": "example", "repeat": 3, "id": "q09", "seed": 5203009, "answer": "The policy states that a waiver lasts for one release only, and only the head librarian can change the policy, which means the head librarian has the authority to waive critical defects."}
+{"prompt": "example", "repeat": 3, "id": "q10", "seed": 5203010, "answer": "The waiver only lasts for one release only."}
+{"prompt": "example", "repeat": 3, "id": "q11", "seed": 5203011, "answer": "The medium defect must be fixed within 30 days."}
+{"prompt": "example", "repeat": 3, "id": "q12", "seed": 5203012, "answer": "The deadline for fixing a low defect is 30 days."}
+{"prompt": "example", "repeat": 3, "id": "q13", "seed": 5203013, "answer": "Critical defects get a first response within 1 hour, at any time of day."}
+{"prompt": "example", "repeat": 3, "id": "q14", "seed": 5203014, "answer": "High defects get a first response time within 4 working hours."}
+{"prompt": "example", "repeat": 3, "id": "q15", "seed": 5203015, "answer": "Medium defects get a first response within 2 working days."}
+{"prompt": "example", "repeat": 3, "id": "q16", "seed": 5203016, "answer": "The first response to the critical defect is due within 1 hour, at any time of day."}
+{"prompt": "example", "repeat": 3, "id": "q17", "seed": 5203017, "answer": "There are 420 automated tests in the regression suite."}
+{"prompt": "example", "repeat": 3, "id": "q18", "seed": 5203018, "answer": "The regression suite runs every night at 2 am."}
+{"prompt": "example", "repeat": 3, "id": "q19", "seed": 5203019, "answer": "A release needs a pass rate of 98 percent or more, and every failed test needs a linked defect."}
+{"prompt": "example", "repeat": 3, "id": "q20", "seed": 5203020, "answer": "The library is closed on holidays, unless the head librarian changes that. Since it is currently closed on a holiday, a nightly run of the library cannot be completed, and therefore the Harbor release cannot be considered."}
+{"prompt": "example", "repeat": 3, "id": "q21", "seed": 5203021, "answer": "Every failed test must have a linked defect."}
+{"prompt": "example", "repeat": 3, "id": "q22", "seed": 5203022, "answer": "A flaky test is a test that fails and then passes on a rerun, which moves to quarantine after 3 flaky results in 7 days."}
+{"prompt": "example", "repeat": 3, "id": "q23", "seed": 5203023, "answer": "A flaky test moves to quarantine after 3 flaky results in 7 days."}
+{"prompt": "example", "repeat": 3, "id": "q24", "seed": 5203024, "answer": "The answer is no, a quarantined test does not count toward the pass rate. According to the policy, a flaky test moves to quarantine after 3 flaky results in 7 days, and a quarantined test is not counted toward the pass rate."}
+{"prompt": "example", "repeat": 3, "id": "q25", "seed": 5203025, "answer": "The owner has 10 working days to fix or delete a quarantined test."}
+{"prompt": "example", "repeat": 3, "id": "q26", "seed": 5203026, "answer": "The performance tests run every Friday on the staging environment."}
+{"prompt": "example", "repeat": 3, "id": "q27", "seed": 5203027, "answer": "Performance tests run every Friday on the staging environment."}
+{"prompt": "example", "repeat": 3, "id": "q28", "seed": 5203028, "answer": "The checkout page must load in under 2 seconds for 95 percent of requests with 500 users at once."}
+{"prompt": "example", "repeat": 3, "id": "q29", "seed": 5203029, "answer": "The policy does not specify the number of users at once for the checkout page, only that the performance test must load in under 2 seconds for 95 percent of requests with 500 users at once."}
+{"prompt": "example", "repeat": 3, "id": "q30", "seed": 5203030, "answer": "There is no information provided in the policy regarding what happens when performance tests show a 12 percent slower performance than the last release."}
+{"prompt": "example", "repeat": 3, "id": "q31", "seed": 5203031, "answer": "No, performance is not a sufficient reason to block the release. According to the policy, only a \"flaky test\" that fails after a rerun, and then passes again on a subsequent rerun, is marked as flaky. This means that if the performance test is not flaky, it is assumed to pass and does not count toward the pass rate."}
+{"prompt": "example", "repeat": 3, "id": "q32", "seed": 5203032, "answer": "The library follows WCAG 2.2 level AA accessibility standard."}
+{"prompt": "example", "repeat": 3, "id": "q33", "seed": 5203033, "answer": "Automated accessibility checks run on every pull request, but only automated checks run on every Friday on the staging environment."}
+{"prompt": "example", "repeat": 3, "id": "q34", "seed": 5203034, "answer": "The manual screen reader check is done once per quarter by the design team."}
+{"prompt": "example", "repeat": 3, "id": "q35", "seed": 5203035, "answer": "The manual screen reader check is performed by the test team, specifically the design team."}
+{"prompt": "example", "repeat": 3, "id": "q36", "seed": 5203036, "answer": "Staging is refreshed from production every Sunday."}
+{"prompt": "example", "repeat": 3, "id": "q37", "seed": 5203037, "answer": "Customer names and emails are masked when staging is refreshed, as stated in the policy: \"Staging is refreshed from production every Sunday, with customer names and emails masked.\""}
+{"prompt": "example", "repeat": 3, "id": "q38", "seed": 5203038, "answer": "According to the policy, testers may not copy production data to their own computers."}
+{"prompt": "example", "repeat": 3, "id": "q39", "seed": 5203039, "answer": "You need to have permission from the head librarian to access staging, as stated in the policy: \"Only the head librarian may change that.\""}
+{"prompt": "example", "repeat": 3, "id": "q40", "seed": 5203040, "answer": "The staging access expires after 90 days without use."}
+{"prompt": "example", "repeat": 3, "id": "q41", "seed": 5203041, "answer": "The rollback is started when the error rate stays above 2 percent for 10 minutes after a release, unless the on-call engineer starts a rollback without approval."}
+{"prompt": "example", "repeat": 3, "id": "q42", "seed": 5203042, "answer": "The error rate is 3 percent for 5 minutes after a release, which is above the threshold of 2 percent. Therefore, a rollback should be started."}
+{"prompt": "example", "repeat": 3, "id": "q43", "seed": 5203043, "answer": "No, the on-call engineer does not need approval to start a rollback, except in cases where the rollback is started without the approval of the on-call engineer."}
+{"prompt": "example", "repeat": 3, "id": "q44", "seed": 5203044, "answer": "A rollback is started when the error rate stays above 2 percent for 10 minutes after a release."}
+{"prompt": "example", "repeat": 3, "id": "q45", "seed": 5203045, "answer": "The review is held within 5 working days of any rollback."}
+{"prompt": "example", "repeat": 3, "id": "q46", "seed": 5203046, "answer": "The rollback review does not name individuals."}
+{"prompt": "example", "repeat": 3, "id": "q47", "seed": 5203047, "answer": "Test evidence is kept for 18 months."}
+{"prompt": "example", "repeat": 3, "id": "q48", "seed": 5203048, "answer": "Screenshots are required for failed manual tests only."}
+{"prompt": "example", "repeat": 3, "id": "q49", "seed": 5203049, "answer": "Test evidence is kept for 18 months, and exploratory testing sessions last 90 minutes, with a written goal but no script."}
+{"prompt": "example", "repeat": 3, "id": "q50", "seed": 5203050, "answer": "No, an exploratory testing session does not need a script."}
