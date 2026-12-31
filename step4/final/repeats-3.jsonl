@@ -1,0 +1,12 @@
+{"tool": "verdict_repeats", "versions": 1, "gain": 0.0, "drift": 0.0, "times": 1000, "false_win": 0, "found": 0, "false_seeds": [], "found_seeds": []}
+{"tool": "verdict_repeats", "versions": 5, "gain": 0.0, "drift": 0.0, "times": 1000, "false_win": 0, "found": 0, "false_seeds": [], "found_seeds": []}
+{"tool": "verdict_repeats", "versions": 20, "gain": 0.0, "drift": 0.0, "times": 1000, "false_win": 0, "found": 0, "false_seeds": [], "found_seeds": []}
+{"tool": "verdict_repeats", "versions": 1, "gain": 0.0, "drift": 0.1, "times": 1000, "false_win": 0, "found": 0, "false_seeds": [], "found_seeds": []}
+{"tool": "verdict_repeats", "versions": 5, "gain": 0.0, "drift": 0.1, "times": 1000, "false_win": 0, "found": 0, "false_seeds": [], "found_seeds": []}
+{"tool": "verdict_repeats", "versions": 20, "gain": 0.0, "drift": 0.1, "times": 1000, "false_win": 0, "found": 0, "false_seeds": [], "found_seeds": []}
+{"tool": "verdict_repeats", "versions": 1, "gain": 0.05, "drift": 0.0, "times": 1000, "false_win": 0, "found": 0, "false_seeds": [], "found_seeds": []}
+{"tool": "verdict_repeats", "versions": 1, "gain": 0.1, "drift": 0.0, "times": 1000, "false_win": 0, "found": 0, "false_seeds": [], "found_seeds": []}
+{"tool": "verdict_repeats", "versions": 1, "gain": 0.2, "drift": 0.0, "times": 1000, "false_win": 0, "found": 0, "false_seeds": [], "found_seeds": []}
+{"tool": "verdict_repeats", "versions": 5, "gain": 0.05, "drift": 0.0, "times": 1000, "false_win": 0, "found": 0, "false_seeds": [], "found_seeds": []}
+{"tool": "verdict_repeats", "versions": 5, "gain": 0.1, "drift": 0.0, "times": 1000, "false_win": 0, "found": 0, "false_seeds": [], "found_seeds": []}
+{"tool": "verdict_repeats", "versions": 5, "gain": 0.2, "drift": 0.0, "times": 1000, "false_win": 0, "found": 0, "false_seeds": [], "found_seeds": []}
