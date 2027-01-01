@@ -23,6 +23,8 @@ the 36 ways to pair them, though nothing had changed.
 
 **The AI judge was fooled.** Scored by DeepEval's G-Eval instead of the fact check, `same-again` is
 called better, with p = 0.02. That is wrong. A verdict removes most false wins, not all of them.
+MLflow and Kiln, given each question's average, made the same mistake. With their level divided by
+hand, as described below, they did not.
 
 ## Run it
 
@@ -55,7 +57,8 @@ score each one; try `--questions 10 --repeats 3` first.
 
 1. Save each version's DeepEval results in its own folder:
    `evaluate(cases, metrics=[metric], display_config=DisplayConfig(results_folder="results/short"))`
-2. Do that at least 3 times for every version, with new answers each time.
+2. Do that at least 3 times for every version, with new answers each time. 6 is much better: in
+   simulations it found a 10 point gain in 79% of rounds, against 43% with 3.
 3. Run `tune-verdict changes results/original results/short`.
 
 ## Beside MLflow and Kiln
