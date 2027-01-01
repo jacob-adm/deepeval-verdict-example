@@ -1,0 +1,2 @@
+deepeval==4.3.7
+tune-verdict @ https://github.com/jacob-adm/tune-verdict/releases/download/v0.9.0/tune_verdict-0.9.0-py3-none-any.whl

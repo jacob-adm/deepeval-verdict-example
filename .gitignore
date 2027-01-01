@@ -3,3 +3,4 @@ __pycache__/
 .deepeval/
 .DS_Store
 step2/runs/
+results/
