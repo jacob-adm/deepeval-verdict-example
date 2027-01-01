@@ -3,7 +3,7 @@
 usage: verdict.py ANSWERS SCORES RUNS_DIR --changes a,b [--metric fact|geval|similarity] [--alpha A]
 Each change is compared with "original" on its own, over all repeats. ALPHA is already split.
 """
-import argparse, json, pathlib, shutil, subprocess, sys
+import argparse, json, pathlib, shutil, subprocess, sys, sysconfig
 
 def runs(answers, scores, name, metric):
     """One run file per repeat of the prompt: {question id: score}."""
@@ -19,16 +19,20 @@ def answer(result, change):
     if settings["winner"] is None: return "can't tell", rows
     return ("better" if rows[change]["setting"] == settings["winner"] else "worse"), rows
 
+def safe(name):
+    """A file name every system accepts: Windows refuses a colon."""
+    return name.replace("#", "-").replace(":", "-")
+
 def main():
     a = argparse.ArgumentParser(); a.add_argument("answers"); a.add_argument("scores"); a.add_argument("runs"); a.add_argument("--changes", required=True)
     a.add_argument("--metric", default="fact"); a.add_argument("--alpha", default="0.0125"); a.add_argument("--raw", action="store_true"); a = a.parse_args()
     answers = [json.loads(l) for l in open(a.answers)]
     scores = {(r["id"], r["answer"]): r for r in map(json.loads, open(a.scores))}
     for change in a.changes.split(","):
-        d = pathlib.Path(a.runs) / f"{change}-{a.metric}".replace("#", "-"); d.mkdir(parents=True, exist_ok=True); files = []
+        d = pathlib.Path(a.runs) / safe(f"{change}-{a.metric}"); d.mkdir(parents=True, exist_ok=True); files = []
         for r in runs(answers, scores, "original", a.metric) + runs(answers, scores, change, a.metric):
-            f = d / (r["run"].replace("#", "-") + ".json"); f.write_text(json.dumps(r)); files.append(str(f))
-        exe = shutil.which("tune-verdict", path=str(pathlib.Path(sys.executable).parent))
+            f = d / (safe(r["run"]) + ".json"); f.write_text(json.dumps(r)); files.append(str(f))
+        exe = shutil.which("tune-verdict", path=sysconfig.get_path("scripts")) or sys.exit("tune-verdict is not installed for this Python")
         p = subprocess.run([exe, "verdict", *files, "--alpha", a.alpha, "--json"], capture_output=True, text=True)
         if p.returncode not in (0, 1): sys.exit(p.stderr)
         result = json.loads(p.stdout); (d / "verdict.out").write_text(p.stdout)

@@ -20,6 +20,9 @@ def verdict(change_rate, base_rate=0.6, repeats=6):
 class Verdict(unittest.TestCase):
     def test_a_real_gain_is_better(self): self.assertIn("-> better", verdict(0.9))
     def test_a_real_loss_is_worse(self): self.assertIn("-> worse", verdict(0.3))
+    def test_file_names_work_on_windows(self):
+        sys.path.insert(0, str(ROOT / "step2")); from verdict import safe
+        self.assertEqual(safe("original@qwen3:8b-fact#2"), "original@qwen3-8b-fact-2")
     def test_no_change_cannot_be_told(self): self.assertIn("-> can't tell", verdict(0.6))
 
 if __name__ == "__main__": unittest.main()
