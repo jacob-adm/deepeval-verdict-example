@@ -33,11 +33,13 @@ answers through DeepEval, in about a minute.
 
 ```sh
 python -m venv .venv
-. .venv/bin/activate          # Windows: .venv\Scripts\activate
+. .venv/bin/activate
 python -m pip install -r requirements.txt
 python example.py
 tune-verdict changes results/original results/same-again results/short results/vague results/larger-model --metric Facts
 ```
+
+On Windows the second line is `.venv\Scripts\activate`.
 
 Use `--metric Judge` for the AI judge's scores.
 

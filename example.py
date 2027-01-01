@@ -15,7 +15,7 @@ import shutil
 import sys
 
 os.environ.setdefault("DEEPEVAL_TELEMETRY_OPT_OUT", "1")
-# DeepEval prints check marks, which Windows cannot write to a file or a pipe in its own encoding.
+# DeepEval prints symbols that are not in the encoding Windows uses when output goes to a file or a pipe.
 for stream in (sys.stdout, sys.stderr):
     stream.reconfigure(encoding="utf-8")
 ROOT = pathlib.Path(__file__).resolve().parent
