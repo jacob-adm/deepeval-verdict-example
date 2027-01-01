@@ -3,7 +3,7 @@
 usage: verdict.py ANSWERS SCORES RUNS_DIR --changes a,b [--metric fact|geval|similarity] [--alpha A]
 Each change is compared with "original" on its own, over all repeats. ALPHA is already split.
 """
-import argparse, json, pathlib, shutil, subprocess, sys
+import argparse, json, pathlib, shutil, subprocess, sys, sysconfig
 
 def runs(answers, scores, name, metric):
     """One run file per repeat of the prompt: {question id: score}."""
@@ -28,7 +28,7 @@ def main():
         d = pathlib.Path(a.runs) / f"{change}-{a.metric}".replace("#", "-"); d.mkdir(parents=True, exist_ok=True); files = []
         for r in runs(answers, scores, "original", a.metric) + runs(answers, scores, change, a.metric):
             f = d / (r["run"].replace("#", "-") + ".json"); f.write_text(json.dumps(r)); files.append(str(f))
-        exe = shutil.which("tune-verdict", path=str(pathlib.Path(sys.executable).parent))
+        exe = shutil.which("tune-verdict", path=sysconfig.get_path("scripts"))
         p = subprocess.run([exe, "verdict", *files, "--alpha", a.alpha, "--json"], capture_output=True, text=True)
         if p.returncode not in (0, 1): sys.exit(p.stderr)
         result = json.loads(p.stdout); (d / "verdict.out").write_text(p.stdout)

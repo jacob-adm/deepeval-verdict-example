@@ -15,6 +15,9 @@ import shutil
 import sys
 
 os.environ.setdefault("DEEPEVAL_TELEMETRY_OPT_OUT", "1")
+# DeepEval prints check marks, which Windows cannot write to a file or a pipe in its own encoding.
+for stream in (sys.stdout, sys.stderr):
+    stream.reconfigure(encoding="utf-8")
 ROOT = pathlib.Path(__file__).resolve().parent
 sys.path[:0] = [str(ROOT / folder) for folder in ("data", "step1", "step2")]
 

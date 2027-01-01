@@ -1,5 +1,5 @@
 """The whole example as a reader runs it: replay the saved answers, then ask tune-verdict."""
-import json, pathlib, shutil, subprocess, sys, tempfile, unittest
+import json, os, pathlib, shutil, subprocess, sys, sysconfig, tempfile, unittest
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 FOLDERS = ["original", "same-again", "short", "vague", "larger-model"]
 
@@ -7,14 +7,15 @@ class Example(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.dir = tempfile.TemporaryDirectory(); cls.out = pathlib.Path(cls.dir.name) / "results"
-        cls.replay = subprocess.run([sys.executable, str(ROOT / "example.py"), "--out", str(cls.out)], cwd=cls.dir.name, capture_output=True)
+        cls.replay = subprocess.run([sys.executable, str(ROOT / "example.py"), "--out", str(cls.out)], cwd=cls.dir.name,
+                                    capture_output=True, env={**os.environ, "PYTHONIOENCODING": "cp1252"})  # as on Windows
         if cls.replay.returncode: raise AssertionError(cls.replay.stderr.decode("utf-8", "replace")[-2000:])
 
     @classmethod
     def tearDownClass(cls): cls.dir.cleanup()
 
     def verdicts(self, metric):
-        tool = shutil.which("tune-verdict", path=str(pathlib.Path(sys.executable).parent))
+        tool = shutil.which("tune-verdict", path=sysconfig.get_path("scripts"))
         p = subprocess.run([tool, "changes", *[str(self.out / f) for f in FOLDERS], "--metric", metric, "--json"], capture_output=True)
         self.assertEqual((p.returncode, p.stderr), (0, b""))
         return {r["name"]: (r["result"], round(r["score"], 3)) for r in json.loads(p.stdout)["changes"]}
